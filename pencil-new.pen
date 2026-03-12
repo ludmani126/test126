@@ -1,0 +1,1469 @@
+{
+  "version": "1.0.0",
+  "children": [
+    {
+      "id": "mainContainer",
+      "type": "frame",
+      "name": "代办业务监管平台仪表盘",
+      "layout": "horizontal",
+      "width": 1440,
+      "height": 900,
+      "fill": "#F5F7FA",
+      "children": [
+        {
+          "id": "sidebar",
+          "type": "frame",
+          "name": "左侧导航菜单",
+          "layout": "vertical",
+          "width": 240,
+          "height": "fill_container",
+          "fill": "#1A1A2E",
+          "padding": [0, 0],
+          "children": [
+            {
+              "id": "logoArea",
+              "type": "frame",
+              "name": "Logo区域",
+              "layout": "horizontal",
+              "width": "fill_container",
+              "height": 70,
+              "fill": "#1A1A2E",
+              "padding": [24, 0],
+              "alignItems": "center",
+              "children": [
+                {
+                  "id": "logoIcon",
+                  "type": "frame",
+                  "name": "Logo图标",
+                  "width": 36,
+                  "height": 36,
+                  "fill": "#3B82F6",
+                  "cornerRadius": 8
+                },
+                {
+                  "id": "logoText",
+                  "type": "text",
+                  "name": "Logo文字",
+                  "content": "监管平台",
+                  "fontSize": 18,
+                  "fontWeight": "bold",
+                  "fill": "#FFFFFF",
+                  "marginLeft": 12
+                }
+              ]
+            },
+            {
+              "id": "navMenu",
+              "type": "frame",
+              "name": "导航菜单",
+              "layout": "vertical",
+              "width": "fill_container",
+              "height": "fit_content",
+              "fill": "#1A1A2E",
+              "gap": 4,
+              "children": [
+                {
+                  "id": "navItem1",
+                  "type": "frame",
+                  "name": "监管账户管理",
+                  "layout": "vertical",
+                  "width": "fill_container",
+                  "height": "fit_content",
+                  "fill": "#3B82F6",
+                  "padding": [16, 12],
+                  "children": [
+                    {
+                      "id": "navItem1Title",
+                      "type": "text",
+                      "name": "监管账户管理标题",
+                      "content": "监管账户管理",
+                      "fontSize": 14,
+                      "fontWeight": "500",
+                      "fill": "#FFFFFF"
+                    },
+                    {
+                      "id": "navItem1Sub",
+                      "type": "frame",
+                      "name": "子菜单",
+                      "layout": "vertical",
+                      "width": "fill_container",
+                      "height": "fit_content",
+                      "fill": "transparent",
+                      "padding": [8, 8],
+                      "gap": 8,
+                      "children": [
+                        {
+                          "id": "subItem1",
+                          "type": "text",
+                          "name": "部门评价机制管理",
+                          "content": "部门评价机制管理",
+                          "fontSize": 12,
+                          "fill": "#94A3B8"
+                        },
+                        {
+                          "id": "subItem2",
+                          "type": "text",
+                          "name": "中介机构信息查询",
+                          "content": "中介机构信息查询",
+                          "fontSize": 12,
+                          "fill": "#94A3B8"
+                        },
+                        {
+                          "id": "subItem3",
+                          "type": "text",
+                          "name": "部门评价信息查询",
+                          "content": "部门评价信息查询",
+                          "fontSize": 12,
+                          "fill": "#94A3B8"
+                        },
+                        {
+                          "id": "subItem4",
+                          "type": "text",
+                          "name": "评价考核及返",
+                          "content": "评价考核及返",
+                          "fontSize": 12,
+                          "fill": "#94A3B8"
+                        },
+                        {
+                          "id": "subItem5",
+                          "type": "text",
+                          "name": "中介机构评价统计",
+                          "content": "中介机构评价统计",
+                          "fontSize": 12,
+                          "fill": "#94A3B8"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "navItem2",
+                  "type": "frame",
+                  "name": "培训数据管理",
+                  "layout": "horizontal",
+                  "width": "fill_container",
+                  "height": 48,
+                  "fill": "transparent",
+                  "padding": [16, 0],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "navItem2Text",
+                      "type": "text",
+                      "name": "培训数据管理文字",
+                      "content": "培训数据管理",
+                      "fontSize": 14,
+                      "fill": "#94A3B8"
+                    }
+                  ]
+                },
+                {
+                  "id": "navItem3",
+                  "type": "frame",
+                  "name": "字典管理",
+                  "layout": "horizontal",
+                  "width": "fill_container",
+                  "height": 48,
+                  "fill": "transparent",
+                  "padding": [16, 0],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "navItem3Text",
+                      "type": "text",
+                      "name": "字典管理文字",
+                      "content": "字典管理",
+                      "fontSize": 14,
+                      "fill": "#94A3B8"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mainContent",
+          "type": "frame",
+          "name": "主内容区",
+          "layout": "vertical",
+          "width": 1200,
+          "height": "fill_container",
+          "fill": "#F5F7FA",
+          "children": [
+            {
+              "id": "topBar",
+              "type": "frame",
+              "name": "顶部栏",
+              "layout": "horizontal",
+              "width": "fill_container",
+              "height": 70,
+              "fill": "#FFFFFF",
+              "padding": [24, 0],
+              "alignItems": "center",
+              "justifyContent": "space_between",
+              "children": [
+                {
+                  "id": "pageTitle",
+                  "type": "text",
+                  "name": "页面标题",
+                  "content": "代办业务监管平台",
+                  "fontSize": 20,
+                  "fontWeight": "bold",
+                  "fill": "#1A1A2E"
+                },
+                {
+                  "id": "userArea",
+                  "type": "frame",
+                  "name": "用户区域",
+                  "layout": "horizontal",
+                  "width": "fit_content",
+                  "height": "fit_content",
+                  "fill": "transparent",
+                  "alignItems": "center",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "id": "userAvatar",
+                      "type": "frame",
+                      "name": "用户头像",
+                      "width": 36,
+                      "height": 36,
+                      "fill": "#3B82F6",
+                      "cornerRadius": 18
+                    },
+                    {
+                      "id": "userName",
+                      "type": "text",
+                      "name": "用户名",
+                      "content": "管理员",
+                      "fontSize": 14,
+                      "fill": "#64748B"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "contentArea",
+              "type": "frame",
+              "name": "内容区域",
+              "layout": "vertical",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "#F5F7FA",
+              "padding": [24, 24],
+              "gap": 24,
+              "children": [
+                {
+                  "id": "statsCards",
+                  "type": "frame",
+                  "name": "数据概览卡片",
+                  "layout": "horizontal",
+                  "width": "fill_container",
+                  "height": 140,
+                  "fill": "transparent",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "id": "card1",
+                      "type": "frame",
+                      "name": "代办机构卡片",
+                      "layout": "horizontal",
+                      "width": 270,
+                      "height": 140,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 12,
+                      "padding": [20, 20],
+                      "shadow": "0 2px 8px rgba(0,0,0,0.08)",
+                      "children": [
+                        {
+                          "id": "card1Content",
+                          "type": "frame",
+                          "name": "卡片内容",
+                          "layout": "vertical",
+                          "width": 150,
+                          "height": "fill_container",
+                          "fill": "transparent",
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "id": "card1Label",
+                              "type": "text",
+                              "name": "标签",
+                              "content": "代办机构",
+                              "fontSize": 14,
+                              "fill": "#64748B"
+                            },
+                            {
+                              "id": "card1Value",
+                              "type": "text",
+                              "name": "数值",
+                              "content": "9,088家",
+                              "fontSize": 28,
+                              "fontWeight": "bold",
+                              "fill": "#1A1A2E",
+                              "marginTop": 8
+                            },
+                            {
+                              "id": "card1Change",
+                              "type": "text",
+                              "name": "变化",
+                              "content": "今日新增 83家",
+                              "fontSize": 12,
+                              "fill": "#3B82F6",
+                              "marginTop": 8
+                            }
+                          ]
+                        },
+                        {
+                          "id": "card1Icon",
+                          "type": "frame",
+                          "name": "图标",
+                          "width": 60,
+                          "height": 60,
+                          "fill": "#EFF6FF",
+                          "cornerRadius": 12
+                        }
+                      ]
+                    },
+                    {
+                      "id": "card2",
+                      "type": "frame",
+                      "name": "代办人员卡片",
+                      "layout": "horizontal",
+                      "width": 270,
+                      "height": 140,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 12,
+                      "padding": [20, 20],
+                      "shadow": "0 2px 8px rgba(0,0,0,0.08)",
+                      "children": [
+                        {
+                          "id": "card2Content",
+                          "type": "frame",
+                          "name": "卡片内容",
+                          "layout": "vertical",
+                          "width": 150,
+                          "height": "fill_container",
+                          "fill": "transparent",
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "id": "card2Label",
+                              "type": "text",
+                              "name": "标签",
+                              "content": "代办人员",
+                              "fontSize": 14,
+                              "fill": "#64748B"
+                            },
+                            {
+                              "id": "card2Value",
+                              "type": "text",
+                              "name": "数值",
+                              "content": "1,062人",
+                              "fontSize": 28,
+                              "fontWeight": "bold",
+                              "fill": "#1A1A2E",
+                              "marginTop": 8
+                            },
+                            {
+                              "id": "card2Change",
+                              "type": "text",
+                              "name": "变化",
+                              "content": "今日新增 101人",
+                              "fontSize": 12,
+                              "fill": "#10B981",
+                              "marginTop": 8
+                            }
+                          ]
+                        },
+                        {
+                          "id": "card2Icon",
+                          "type": "frame",
+                          "name": "图标",
+                          "width": 60,
+                          "height": 60,
+                          "fill": "#ECFDF5",
+                          "cornerRadius": 12
+                        }
+                      ]
+                    },
+                    {
+                      "id": "card3",
+                      "type": "frame",
+                      "name": "代办业务卡片",
+                      "layout": "horizontal",
+                      "width": 270,
+                      "height": 140,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 12,
+                      "padding": [20, 20],
+                      "shadow": "0 2px 8px rgba(0,0,0,0.08)",
+                      "children": [
+                        {
+                          "id": "card3Content",
+                          "type": "frame",
+                          "name": "卡片内容",
+                          "layout": "vertical",
+                          "width": 150,
+                          "height": "fill_container",
+                          "fill": "transparent",
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "id": "card3Label",
+                              "type": "text",
+                              "name": "标签",
+                              "content": "代办业务",
+                              "fontSize": 14,
+                              "fill": "#64748B"
+                            },
+                            {
+                              "id": "card3Value",
+                              "type": "text",
+                              "name": "数值",
+                              "content": "1,081个",
+                              "fontSize": 28,
+                              "fontWeight": "bold",
+                              "fill": "#1A1A2E",
+                              "marginTop": 8
+                            },
+                            {
+                              "id": "card3Change",
+                              "type": "text",
+                              "name": "变化",
+                              "content": "今日新增 180个",
+                              "fontSize": 12,
+                              "fill": "#06B6D4",
+                              "marginTop": 8
+                            }
+                          ]
+                        },
+                        {
+                          "id": "card3Icon",
+                          "type": "frame",
+                          "name": "图标",
+                          "width": 60,
+                          "height": 60,
+                          "fill": "#ECFEFF",
+                          "cornerRadius": 12
+                        }
+                      ]
+                    },
+                    {
+                      "id": "card4",
+                      "type": "frame",
+                      "name": "投诉举报卡片",
+                      "layout": "horizontal",
+                      "width": 270,
+                      "height": 140,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 12,
+                      "padding": [20, 20],
+                      "shadow": "0 2px 8px rgba(0,0,0,0.08)",
+                      "children": [
+                        {
+                          "id": "card4Content",
+                          "type": "frame",
+                          "name": "卡片内容",
+                          "layout": "vertical",
+                          "width": 150,
+                          "height": "fill_container",
+                          "fill": "transparent",
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "id": "card4Label",
+                              "type": "text",
+                              "name": "标签",
+                              "content": "投诉举报",
+                              "fontSize": 14,
+                              "fill": "#64748B"
+                            },
+                            {
+                              "id": "card4Value",
+                              "type": "text",
+                              "name": "数值",
+                              "content": "9,084件",
+                              "fontSize": 28,
+                              "fontWeight": "bold",
+                              "fill": "#1A1A2E",
+                              "marginTop": 8
+                            },
+                            {
+                              "id": "card4Change",
+                              "type": "text",
+                              "name": "变化",
+                              "content": "今日新增 1,080件",
+                              "fontSize": 12,
+                              "fill": "#F59E0B",
+                              "marginTop": 8
+                            }
+                          ]
+                        },
+                        {
+                          "id": "card4Icon",
+                          "type": "frame",
+                          "name": "图标",
+                          "width": 60,
+                          "height": 60,
+                          "fill": "#FFFBEB",
+                          "cornerRadius": 12
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "chartsArea",
+                  "type": "frame",
+                  "name": "图表区域",
+                  "layout": "horizontal",
+                  "width": "fill_container",
+                  "height": 600,
+                  "fill": "transparent",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "id": "leftCharts",
+                      "type": "frame",
+                      "name": "左侧图表",
+                      "layout": "vertical",
+                      "width": 568,
+                      "height": "fill_container",
+                      "fill": "transparent",
+                      "gap": 20,
+                      "children": [
+                        {
+                          "id": "chart1",
+                          "type": "frame",
+                          "name": "代办机构数量柱状图",
+                          "layout": "vertical",
+                          "width": "fill_container",
+                          "height": 290,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 12,
+                          "padding": [20, 20],
+                          "shadow": "0 2px 8px rgba(0,0,0,0.08)",
+                          "children": [
+                            {
+                              "id": "chart1Title",
+                              "type": "text",
+                              "name": "图表标题",
+                              "content": "代办机构数量趋势",
+                              "fontSize": 16,
+                              "fontWeight": "600",
+                              "fill": "#1A1A2E"
+                            },
+                            {
+                              "id": "chart1Legend",
+                              "type": "frame",
+                              "name": "图例",
+                              "layout": "horizontal",
+                              "width": "fit_content",
+                              "height": "fit_content",
+                              "fill": "transparent",
+                              "gap": 16,
+                              "marginTop": 12,
+                              "children": [
+                                {
+                                  "id": "legend1",
+                                  "type": "frame",
+                                  "name": "今年图例",
+                                  "layout": "horizontal",
+                                  "width": "fit_content",
+                                  "height": "fit_content",
+                                  "fill": "transparent",
+                                  "gap": 6,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "id": "legend1Dot",
+                                      "type": "frame",
+                                      "name": "图例点",
+                                      "width": 8,
+                                      "height": 8,
+                                      "fill": "#3B82F6",
+                                      "cornerRadius": 4
+                                    },
+                                    {
+                                      "id": "legend1Text",
+                                      "type": "text",
+                                      "name": "图例文字",
+                                      "content": "今年",
+                                      "fontSize": 12,
+                                      "fill": "#64748B"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "legend2",
+                                  "type": "frame",
+                                  "name": "去年图例",
+                                  "layout": "horizontal",
+                                  "width": "fit_content",
+                                  "height": "fit_content",
+                                  "fill": "transparent",
+                                  "gap": 6,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "id": "legend2Dot",
+                                      "type": "frame",
+                                      "name": "图例点",
+                                      "width": 8,
+                                      "height": 8,
+                                      "fill": "#93C5FD",
+                                      "cornerRadius": 4
+                                    },
+                                    {
+                                      "id": "legend2Text",
+                                      "type": "text",
+                                      "name": "图例文字",
+                                      "content": "去年",
+                                      "fontSize": 12,
+                                      "fill": "#64748B"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "chart1Bars",
+                              "type": "frame",
+                              "name": "柱状图",
+                              "layout": "horizontal",
+                              "width": "fill_container",
+                              "height": 180,
+                              "fill": "transparent",
+                              "gap": 8,
+                              "alignItems": "flex_end",
+                              "justifyContent": "space_between",
+                              "marginTop": 20,
+                              "children": [
+                                {"id": "bar1", "type": "frame", "name": "1月", "layout": "vertical", "width": 32, "height": "fit_content", "fill": "transparent", "alignItems": "center", "gap": 4, "children": [{"id": "bar1Current", "type": "frame", "name": "今年", "width": 14, "height": 120, "fill": "#3B82F6", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar1Last", "type": "frame", "name": "去年", "width": 14, "height": 100, "fill": "#93C5FD", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar1Label", "type": "text", "name": "标签", "content": "1月", "fontSize": 10, "fill": "#94A3B8"}]},
+                                {"id": "bar2", "type": "frame", "name": "2月", "layout": "vertical", "width": 32, "height": "fit_content", "fill": "transparent", "alignItems": "center", "gap": 4, "children": [{"id": "bar2Current", "type": "frame", "name": "今年", "width": 14, "height": 140, "fill": "#3B82F6", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar2Last", "type": "frame", "name": "去年", "width": 14, "height": 110, "fill": "#93C5FD", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar2Label", "type": "text", "name": "标签", "content": "2月", "fontSize": 10, "fill": "#94A3B8"}]},
+                                {"id": "bar3", "type": "frame", "name": "3月", "layout": "vertical", "width": 32, "height": "fit_content", "fill": "transparent", "alignItems": "center", "gap": 4, "children": [{"id": "bar3Current", "type": "frame", "name": "今年", "width": 14, "height": 160, "fill": "#3B82F6", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar3Last", "type": "frame", "name": "去年", "width": 14, "height": 130, "fill": "#93C5FD", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar3Label", "type": "text", "name": "标签", "content": "3月", "fontSize": 10, "fill": "#94A3B8"}]},
+                                {"id": "bar4", "type": "frame", "name": "4月", "layout": "vertical", "width": 32, "height": "fit_content", "fill": "transparent", "alignItems": "center", "gap": 4, "children": [{"id": "bar4Current", "type": "frame", "name": "今年", "width": 14, "height": 130, "fill": "#3B82F6", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar4Last", "type": "frame", "name": "去年", "width": 14, "height": 115, "fill": "#93C5FD", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar4Label", "type": "text", "name": "标签", "content": "4月", "fontSize": 10, "fill": "#94A3B8"}]},
+                                {"id": "bar5", "type": "frame", "name": "5月", "layout": "vertical", "width": 32, "height": "fit_content", "fill": "transparent", "alignItems": "center", "gap": 4, "children": [{"id": "bar5Current", "type": "frame", "name": "今年", "width": 14, "height": 150, "fill": "#3B82F6", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar5Last", "type": "frame", "name": "去年", "width": 14, "height": 125, "fill": "#93C5FD", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar5Label", "type": "text", "name": "标签", "content": "5月", "fontSize": 10, "fill": "#94A3B8"}]},
+                                {"id": "bar6", "type": "frame", "name": "6月", "layout": "vertical", "width": 32, "height": "fit_content", "fill": "transparent", "alignItems": "center", "gap": 4, "children": [{"id": "bar6Current", "type": "frame", "name": "今年", "width": 14, "height": 170, "fill": "#3B82F6", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar6Last", "type": "frame", "name": "去年", "width": 14, "height": 140, "fill": "#93C5FD", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar6Label", "type": "text", "name": "标签", "content": "6月", "fontSize": 10, "fill": "#94A3B8"}]},
+                                {"id": "bar7", "type": "frame", "name": "7月", "layout": "vertical", "width": 32, "height": "fit_content", "fill": "transparent", "alignItems": "center", "gap": 4, "children": [{"id": "bar7Current", "type": "frame", "name": "今年", "width": 14, "height": 145, "fill": "#3B82F6", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar7Last", "type": "frame", "name": "去年", "width": 14, "height": 120, "fill": "#93C5FD", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar7Label", "type": "text", "name": "标签", "content": "7月", "fontSize": 10, "fill": "#94A3B8"}]},
+                                {"id": "bar8", "type": "frame", "name": "8月", "layout": "vertical", "width": 32, "height": "fit_content", "fill": "transparent", "alignItems": "center", "gap": 4, "children": [{"id": "bar8Current", "type": "frame", "name": "今年", "width": 14, "height": 155, "fill": "#3B82F6", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar8Last", "type": "frame", "name": "去年", "width": 14, "height": 130, "fill": "#93C5FD", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar8Label", "type": "text", "name": "标签", "content": "8月", "fontSize": 10, "fill": "#94A3B8"}]},
+                                {"id": "bar9", "type": "frame", "name": "9月", "layout": "vertical", "width": 32, "height": "fit_content", "fill": "transparent", "alignItems": "center", "gap": 4, "children": [{"id": "bar9Current", "type": "frame", "name": "今年", "width": 14, "height": 165, "fill": "#3B82F6", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar9Last", "type": "frame", "name": "去年", "width": 14, "height": 135, "fill": "#93C5FD", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar9Label", "type": "text", "name": "标签", "content": "9月", "fontSize": 10, "fill": "#94A3B8"}]},
+                                {"id": "bar10", "type": "frame", "name": "10月", "layout": "vertical", "width": 32, "height": "fit_content", "fill": "transparent", "alignItems": "center", "gap": 4, "children": [{"id": "bar10Current", "type": "frame", "name": "今年", "width": 14, "height": 140, "fill": "#3B82F6", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar10Last", "type": "frame", "name": "去年", "width": 14, "height": 115, "fill": "#93C5FD", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar10Label", "type": "text", "name": "标签", "content": "10月", "fontSize": 10, "fill": "#94A3B8"}]},
+                                {"id": "bar11", "type": "frame", "name": "11月", "layout": "vertical", "width": 32, "height": "fit_content", "fill": "transparent", "alignItems": "center", "gap": 4, "children": [{"id": "bar11Current", "type": "frame", "name": "今年", "width": 14, "height": 175, "fill": "#3B82F6", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar11Last", "type": "frame", "name": "去年", "width": 14, "height": 145, "fill": "#93C5FD", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar11Label", "type": "text", "name": "标签", "content": "11月", "fontSize": 10, "fill": "#94A3B8"}]},
+                                {"id": "bar12", "type": "frame", "name": "12月", "layout": "vertical", "width": 32, "height": "fit_content", "fill": "transparent", "alignItems": "center", "gap": 4, "children": [{"id": "bar12Current", "type": "frame", "name": "今年", "width": 14, "height": 160, "fill": "#3B82F6", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar12Last", "type": "frame", "name": "去年", "width": 14, "height": 130, "fill": "#93C5FD", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar12Label", "type": "text", "name": "标签", "content": "12月", "fontSize": 10, "fill": "#94A3B8"}]}
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "chart3",
+                          "type": "frame",
+                          "name": "代办人员数量柱状图",
+                          "layout": "vertical",
+                          "width": "fill_container",
+                          "height": 290,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 12,
+                          "padding": [20, 20],
+                          "shadow": "0 2px 8px rgba(0,0,0,0.08)",
+                          "children": [
+                            {
+                              "id": "chart3Title",
+                              "type": "text",
+                              "name": "图表标题",
+                              "content": "代办人员数量趋势",
+                              "fontSize": 16,
+                              "fontWeight": "600",
+                              "fill": "#1A1A2E"
+                            },
+                            {
+                              "id": "chart3Legend",
+                              "type": "frame",
+                              "name": "图例",
+                              "layout": "horizontal",
+                              "width": "fit_content",
+                              "height": "fit_content",
+                              "fill": "transparent",
+                              "gap": 16,
+                              "marginTop": 12,
+                              "children": [
+                                {
+                                  "id": "legend3",
+                                  "type": "frame",
+                                  "name": "今年图例",
+                                  "layout": "horizontal",
+                                  "width": "fit_content",
+                                  "height": "fit_content",
+                                  "fill": "transparent",
+                                  "gap": 6,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "id": "legend3Dot",
+                                      "type": "frame",
+                                      "name": "图例点",
+                                      "width": 8,
+                                      "height": 8,
+                                      "fill": "#F97316",
+                                      "cornerRadius": 4
+                                    },
+                                    {
+                                      "id": "legend3Text",
+                                      "type": "text",
+                                      "name": "图例文字",
+                                      "content": "今年",
+                                      "fontSize": 12,
+                                      "fill": "#64748B"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "legend4",
+                                  "type": "frame",
+                                  "name": "去年图例",
+                                  "layout": "horizontal",
+                                  "width": "fit_content",
+                                  "height": "fit_content",
+                                  "fill": "transparent",
+                                  "gap": 6,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "id": "legend4Dot",
+                                      "type": "frame",
+                                      "name": "图例点",
+                                      "width": 8,
+                                      "height": 8,
+                                      "fill": "#FDBA74",
+                                      "cornerRadius": 4
+                                    },
+                                    {
+                                      "id": "legend4Text",
+                                      "type": "text",
+                                      "name": "图例文字",
+                                      "content": "去年",
+                                      "fontSize": 12,
+                                      "fill": "#64748B"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "chart3Bars",
+                              "type": "frame",
+                              "name": "柱状图",
+                              "layout": "horizontal",
+                              "width": "fill_container",
+                              "height": 180,
+                              "fill": "transparent",
+                              "gap": 8,
+                              "alignItems": "flex_end",
+                              "justifyContent": "space_between",
+                              "marginTop": 20,
+                              "children": [
+                                {"id": "bar31", "type": "frame", "name": "1月", "layout": "vertical", "width": 32, "height": "fit_content", "fill": "transparent", "alignItems": "center", "gap": 4, "children": [{"id": "bar31Current", "type": "frame", "name": "今年", "width": 14, "height": 80, "fill": "#F97316", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar31Last", "type": "frame", "name": "去年", "width": 14, "height": 65, "fill": "#FDBA74", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar31Label", "type": "text", "name": "标签", "content": "1月", "fontSize": 10, "fill": "#94A3B8"}]},
+                                {"id": "bar32", "type": "frame", "name": "2月", "layout": "vertical", "width": 32, "height": "fit_content", "fill": "transparent", "alignItems": "center", "gap": 4, "children": [{"id": "bar32Current", "type": "frame", "name": "今年", "width": 14, "height": 95, "fill": "#F97316", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar32Last", "type": "frame", "name": "去年", "width": 14, "height": 75, "fill": "#FDBA74", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar32Label", "type": "text", "name": "标签", "content": "2月", "fontSize": 10, "fill": "#94A3B8"}]},
+                                {"id": "bar33", "type": "frame", "name": "3月", "layout": "vertical", "width": 32, "height": "fit_content", "fill": "transparent", "alignItems": "center", "gap": 4, "children": [{"id": "bar33Current", "type": "frame", "name": "今年", "width": 14, "height": 110, "fill": "#F97316", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar33Last", "type": "frame", "name": "去年", "width": 14, "height": 90, "fill": "#FDBA74", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar33Label", "type": "text", "name": "标签", "content": "3月", "fontSize": 10, "fill": "#94A3B8"}]},
+                                {"id": "bar34", "type": "frame", "name": "4月", "layout": "vertical", "width": 32, "height": "fit_content", "fill": "transparent", "alignItems": "center", "gap": 4, "children": [{"id": "bar34Current", "type": "frame", "name": "今年", "width": 14, "height": 100, "fill": "#F97316", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar34Last", "type": "frame", "name": "去年", "width": 14, "height": 85, "fill": "#FDBA74", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar34Label", "type": "text", "name": "标签", "content": "4月", "fontSize": 10, "fill": "#94A3B8"}]},
+                                {"id": "bar35", "type": "frame", "name": "5月", "layout": "vertical", "width": 32, "height": "fit_content", "fill": "transparent", "alignItems": "center", "gap": 4, "children": [{"id": "bar35Current", "type": "frame", "name": "今年", "width": 14, "height": 115, "fill": "#F97316", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar35Last", "type": "frame", "name": "去年", "width": 14, "height": 95, "fill": "#FDBA74", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar35Label", "type": "text", "name": "标签", "content": "5月", "fontSize": 10, "fill": "#94A3B8"}]},
+                                {"id": "bar36", "type": "frame", "name": "6月", "layout": "vertical", "width": 32, "height": "fit_content", "fill": "transparent", "alignItems": "center", "gap": 4, "children": [{"id": "bar36Current", "type": "frame", "name": "今年", "width": 14, "height": 125, "fill": "#F97316", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar36Last", "type": "frame", "name": "去年", "width": 14, "height": 105, "fill": "#FDBA74", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar36Label", "type": "text", "name": "标签", "content": "6月", "fontSize": 10, "fill": "#94A3B8"}]},
+                                {"id": "bar37", "type": "frame", "name": "7月", "layout": "vertical", "width": 32, "height": "fit_content", "fill": "transparent", "alignItems": "center", "gap": 4, "children": [{"id": "bar37Current", "type": "frame", "name": "今年", "width": 14, "height": 105, "fill": "#F97316", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar37Last", "type": "frame", "name": "去年", "width": 14, "height": 90, "fill": "#FDBA74", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar37Label", "type": "text", "name": "标签", "content": "7月", "fontSize": 10, "fill": "#94A3B8"}]},
+                                {"id": "bar38", "type": "frame", "name": "8月", "layout": "vertical", "width": 32, "height": "fit_content", "fill": "transparent", "alignItems": "center", "gap": 4, "children": [{"id": "bar38Current", "type": "frame", "name": "今年", "width": 14, "height": 115, "fill": "#F97316", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar38Last", "type": "frame", "name": "去年", "width": 14, "height": 95, "fill": "#FDBA74", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar38Label", "type": "text", "name": "标签", "content": "8月", "fontSize": 10, "fill": "#94A3B8"}]},
+                                {"id": "bar39", "type": "frame", "name": "9月", "layout": "vertical", "width": 32, "height": "fit_content", "fill": "transparent", "alignItems": "center", "gap": 4, "children": [{"id": "bar39Current", "type": "frame", "name": "今年", "width": 14, "height": 120, "fill": "#F97316", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar39Last", "type": "frame", "name": "去年", "width": 14, "height": 100, "fill": "#FDBA74", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar39Label", "type": "text", "name": "标签", "content": "9月", "fontSize": 10, "fill": "#94A3B8"}]},
+                                {"id": "bar310", "type": "frame", "name": "10月", "layout": "vertical", "width": 32, "height": "fit_content", "fill": "transparent", "alignItems": "center", "gap": 4, "children": [{"id": "bar310Current", "type": "frame", "name": "今年", "width": 14, "height": 100, "fill": "#F97316", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar310Last", "type": "frame", "name": "去年", "width": 14, "height": 85, "fill": "#FDBA74", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar310Label", "type": "text", "name": "标签", "content": "10月", "fontSize": 10, "fill": "#94A3B8"}]},
+                                {"id": "bar311", "type": "frame", "name": "11月", "layout": "vertical", "width": 32, "height": "fit_content", "fill": "transparent", "alignItems": "center", "gap": 4, "children": [{"id": "bar311Current", "type": "frame", "name": "今年", "width": 14, "height": 130, "fill": "#F97316", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar311Last", "type": "frame", "name": "去年", "width": 14, "height": 110, "fill": "#FDBA74", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar311Label", "type": "text", "name": "标签", "content": "11月", "fontSize": 10, "fill": "#94A3B8"}]},
+                                {"id": "bar312", "type": "frame", "name": "12月", "layout": "vertical", "width": 32, "height": "fit_content", "fill": "transparent", "alignItems": "center", "gap": 4, "children": [{"id": "bar312Current", "type": "frame", "name": "今年", "width": 14, "height": 115, "fill": "#F97316", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar312Last", "type": "frame", "name": "去年", "width": 14, "height": 95, "fill": "#FDBA74", "cornerRadius": [2, 2, 0, 0]}, {"id": "bar312Label", "type": "text", "name": "标签", "content": "12月", "fontSize": 10, "fill": "#94A3B8"}]}
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "rightCharts",
+                      "type": "frame",
+                      "name": "右侧图表",
+                      "layout": "vertical",
+                      "width": 568,
+                      "height": "fill_container",
+                      "fill": "transparent",
+                      "gap": 20,
+                      "children": [
+                        {
+                          "id": "chart2",
+                          "type": "frame",
+                          "name": "业务种类占比环形图",
+                          "layout": "vertical",
+                          "width": "fill_container",
+                          "height": 290,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 12,
+                          "padding": [20, 20],
+                          "shadow": "0 2px 8px rgba(0,0,0,0.08)",
+                          "children": [
+                            {
+                              "id": "chart2Title",
+                              "type": "text",
+                              "name": "图表标题",
+                              "content": "业务种类占比",
+                              "fontSize": 16,
+                              "fontWeight": "600",
+                              "fill": "#1A1A2E"
+                            },
+                            {
+                              "id": "chart2Content",
+                              "type": "frame",
+                              "name": "图表内容",
+                              "layout": "horizontal",
+                              "width": "fill_container",
+                              "height": 220,
+                              "fill": "transparent",
+                              "marginTop": 16,
+                              "children": [
+                                {
+                                  "id": "donutChart",
+                                  "type": "frame",
+                                  "name": "环形图",
+                                  "width": 180,
+                                  "height": 180,
+                                  "fill": "transparent",
+                                  "children": [
+                                    {
+                                      "id": "donutCenter",
+                                      "type": "frame",
+                                      "name": "中心内容",
+                                      "layout": "vertical",
+                                      "width": 80,
+                                      "height": 80,
+                                      "fill": "transparent",
+                                      "alignItems": "center",
+                                      "justifyContent": "center",
+                                      "x": 50,
+                                      "y": 50,
+                                      "children": [
+                                        {
+                                          "id": "donutTotalLabel",
+                                          "type": "text",
+                                          "name": "总数标签",
+                                          "content": "总数",
+                                          "fontSize": 12,
+                                          "fill": "#94A3B8"
+                                        },
+                                        {
+                                          "id": "donutTotalValue",
+                                          "type": "text",
+                                          "name": "总数数值",
+                                          "content": "364",
+                                          "fontSize": 24,
+                                          "fontWeight": "bold",
+                                          "fill": "#1A1A2E",
+                                          "marginTop": 4
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "chart2Legend",
+                                  "type": "frame",
+                                  "name": "图例列表",
+                                  "layout": "vertical",
+                                  "width": 320,
+                                  "height": "fill_container",
+                                  "fill": "transparent",
+                                  "gap": 12,
+                                  "children": [
+                                    {
+                                      "id": "legendItem1",
+                                      "type": "frame",
+                                      "name": "图例项1",
+                                      "layout": "horizontal",
+                                      "width": "fill_container",
+                                      "height": "fit_content",
+                                      "fill": "transparent",
+                                      "justifyContent": "space_between",
+                                      "children": [
+                                        {
+                                          "id": "legendItem1Left",
+                                          "type": "frame",
+                                          "name": "左侧",
+                                          "layout": "horizontal",
+                                          "width": "fit_content",
+                                          "height": "fit_content",
+                                          "fill": "transparent",
+                                          "gap": 8,
+                                          "alignItems": "center",
+                                          "children": [
+                                            {
+                                              "id": "legendItem1Dot",
+                                              "type": "frame",
+                                              "name": "圆点",
+                                              "width": 10,
+                                              "height": 10,
+                                              "fill": "#3B82F6",
+                                              "cornerRadius": 5
+                                            },
+                                            {
+                                              "id": "legendItem1Text",
+                                              "type": "text",
+                                              "name": "文字",
+                                              "content": "个体设立",
+                                              "fontSize": 13,
+                                              "fill": "#475569"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "id": "legendItem1Value",
+                                          "type": "text",
+                                          "name": "数值",
+                                          "content": "40%",
+                                          "fontSize": 13,
+                                          "fontWeight": "600",
+                                          "fill": "#1A1A2E"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "legendItem2",
+                                      "type": "frame",
+                                      "name": "图例项2",
+                                      "layout": "horizontal",
+                                      "width": "fill_container",
+                                      "height": "fit_content",
+                                      "fill": "transparent",
+                                      "justifyContent": "space_between",
+                                      "children": [
+                                        {
+                                          "id": "legendItem2Left",
+                                          "type": "frame",
+                                          "name": "左侧",
+                                          "layout": "horizontal",
+                                          "width": "fit_content",
+                                          "height": "fit_content",
+                                          "fill": "transparent",
+                                          "gap": 8,
+                                          "alignItems": "center",
+                                          "children": [
+                                            {
+                                              "id": "legendItem2Dot",
+                                              "type": "frame",
+                                              "name": "圆点",
+                                              "width": 10,
+                                              "height": 10,
+                                              "fill": "#10B981",
+                                              "cornerRadius": 5
+                                            },
+                                            {
+                                              "id": "legendItem2Text",
+                                              "type": "text",
+                                              "name": "文字",
+                                              "content": "公司设立",
+                                              "fontSize": 13,
+                                              "fill": "#475569"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "id": "legendItem2Value",
+                                          "type": "text",
+                                          "name": "数值",
+                                          "content": "21%",
+                                          "fontSize": 13,
+                                          "fontWeight": "600",
+                                          "fill": "#1A1A2E"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "legendItem3",
+                                      "type": "frame",
+                                      "name": "图例项3",
+                                      "layout": "horizontal",
+                                      "width": "fill_container",
+                                      "height": "fit_content",
+                                      "fill": "transparent",
+                                      "justifyContent": "space_between",
+                                      "children": [
+                                        {
+                                          "id": "legendItem3Left",
+                                          "type": "frame",
+                                          "name": "左侧",
+                                          "layout": "horizontal",
+                                          "width": "fit_content",
+                                          "height": "fit_content",
+                                          "fill": "transparent",
+                                          "gap": 8,
+                                          "alignItems": "center",
+                                          "children": [
+                                            {
+                                              "id": "legendItem3Dot",
+                                              "type": "frame",
+                                              "name": "圆点",
+                                              "width": 10,
+                                              "height": 10,
+                                              "fill": "#F59E0B",
+                                              "cornerRadius": 5
+                                            },
+                                            {
+                                              "id": "legendItem3Text",
+                                              "type": "text",
+                                              "name": "文字",
+                                              "content": "个体注销",
+                                              "fontSize": 13,
+                                              "fill": "#475569"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "id": "legendItem3Value",
+                                          "type": "text",
+                                          "name": "数值",
+                                          "content": "24%",
+                                          "fontSize": 13,
+                                          "fontWeight": "600",
+                                          "fill": "#1A1A2E"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "legendItem4",
+                                      "type": "frame",
+                                      "name": "图例项4",
+                                      "layout": "horizontal",
+                                      "width": "fill_container",
+                                      "height": "fit_content",
+                                      "fill": "transparent",
+                                      "justifyContent": "space_between",
+                                      "children": [
+                                        {
+                                          "id": "legendItem4Left",
+                                          "type": "frame",
+                                          "name": "左侧",
+                                          "layout": "horizontal",
+                                          "width": "fit_content",
+                                          "height": "fit_content",
+                                          "fill": "transparent",
+                                          "gap": 8,
+                                          "alignItems": "center",
+                                          "children": [
+                                            {
+                                              "id": "legendItem4Dot",
+                                              "type": "frame",
+                                              "name": "圆点",
+                                              "width": 10,
+                                              "height": 10,
+                                              "fill": "#8B5CF6",
+                                              "cornerRadius": 5
+                                            },
+                                            {
+                                              "id": "legendItem4Text",
+                                              "type": "text",
+                                              "name": "文字",
+                                              "content": "公司变更",
+                                              "fontSize": 13,
+                                              "fill": "#475569"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "id": "legendItem4Value",
+                                          "type": "text",
+                                          "name": "数值",
+                                          "content": "15%",
+                                          "fontSize": 13,
+                                          "fontWeight": "600",
+                                          "fill": "#1A1A2E"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "chart4",
+                          "type": "frame",
+                          "name": "代办机构排名列表",
+                          "layout": "vertical",
+                          "width": "fill_container",
+                          "height": 290,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 12,
+                          "padding": [20, 20],
+                          "shadow": "0 2px 8px rgba(0,0,0,0.08)",
+                          "children": [
+                            {
+                              "id": "chart4Title",
+                              "type": "text",
+                              "name": "图表标题",
+                              "content": "代办机构排名 Top5",
+                              "fontSize": 16,
+                              "fontWeight": "600",
+                              "fill": "#1A1A2E"
+                            },
+                            {
+                              "id": "rankingList",
+                              "type": "frame",
+                              "name": "排名列表",
+                              "layout": "vertical",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "transparent",
+                              "gap": 12,
+                              "marginTop": 16,
+                              "children": [
+                                {
+                                  "id": "rankItem1",
+                                  "type": "frame",
+                                  "name": "第一名",
+                                  "layout": "horizontal",
+                                  "width": "fill_container",
+                                  "height": 52,
+                                  "fill": "#EFF6FF",
+                                  "cornerRadius": 8,
+                                  "padding": [16, 12],
+                                  "alignItems": "center",
+                                  "justifyContent": "space_between",
+                                  "children": [
+                                    {
+                                      "id": "rankItem1Left",
+                                      "type": "frame",
+                                      "name": "左侧",
+                                      "layout": "horizontal",
+                                      "width": "fit_content",
+                                      "height": "fit_content",
+                                      "fill": "transparent",
+                                      "gap": 12,
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "id": "rank1Badge",
+                                          "type": "frame",
+                                          "name": "排名徽章",
+                                          "width": 28,
+                                          "height": 28,
+                                          "fill": "#F59E0B",
+                                          "cornerRadius": 14,
+                                          "alignItems": "center",
+                                          "justifyContent": "center",
+                                          "children": [
+                                            {
+                                              "id": "rank1Number",
+                                              "type": "text",
+                                              "name": "排名数字",
+                                              "content": "1",
+                                              "fontSize": 14,
+                                              "fontWeight": "bold",
+                                              "fill": "#FFFFFF"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "id": "rank1Name",
+                                          "type": "text",
+                                          "name": "机构名称",
+                                          "content": "金牌代办服务中心",
+                                          "fontSize": 14,
+                                          "fontWeight": "600",
+                                          "fill": "#1A1A2E"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "rank1Score",
+                                      "type": "text",
+                                      "name": "得分",
+                                      "content": "98.5分",
+                                      "fontSize": 16,
+                                      "fontWeight": "bold",
+                                      "fill": "#3B82F6"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "rankItem2",
+                                  "type": "frame",
+                                  "name": "第二名",
+                                  "layout": "horizontal",
+                                  "width": "fill_container",
+                                  "height": 44,
+                                  "fill": "transparent",
+                                  "padding": [16, 0],
+                                  "alignItems": "center",
+                                  "justifyContent": "space_between",
+                                  "children": [
+                                    {
+                                      "id": "rankItem2Left",
+                                      "type": "frame",
+                                      "name": "左侧",
+                                      "layout": "horizontal",
+                                      "width": "fit_content",
+                                      "height": "fit_content",
+                                      "fill": "transparent",
+                                      "gap": 12,
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "id": "rank2Badge",
+                                          "type": "frame",
+                                          "name": "排名徽章",
+                                          "width": 24,
+                                          "height": 24,
+                                          "fill": "#94A3B8",
+                                          "cornerRadius": 12,
+                                          "alignItems": "center",
+                                          "justifyContent": "center",
+                                          "children": [
+                                            {
+                                              "id": "rank2Number",
+                                              "type": "text",
+                                              "name": "排名数字",
+                                              "content": "2",
+                                              "fontSize": 12,
+                                              "fontWeight": "bold",
+                                              "fill": "#FFFFFF"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "id": "rank2Name",
+                                          "type": "text",
+                                          "name": "机构名称",
+                                          "content": "诚信企业服务有限公司",
+                                          "fontSize": 14,
+                                          "fill": "#475569"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "rank2Score",
+                                      "type": "text",
+                                      "name": "得分",
+                                      "content": "96.2分",
+                                      "fontSize": 14,
+                                      "fontWeight": "600",
+                                      "fill": "#64748B"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "rankItem3",
+                                  "type": "frame",
+                                  "name": "第三名",
+                                  "layout": "horizontal",
+                                  "width": "fill_container",
+                                  "height": 44,
+                                  "fill": "transparent",
+                                  "padding": [16, 0],
+                                  "alignItems": "center",
+                                  "justifyContent": "space_between",
+                                  "children": [
+                                    {
+                                      "id": "rankItem3Left",
+                                      "type": "frame",
+                                      "name": "左侧",
+                                      "layout": "horizontal",
+                                      "width": "fit_content",
+                                      "height": "fit_content",
+                                      "fill": "transparent",
+                                      "gap": 12,
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "id": "rank3Badge",
+                                          "type": "frame",
+                                          "name": "排名徽章",
+                                          "width": 24,
+                                          "height": 24,
+                                          "fill": "#B45309",
+                                          "cornerRadius": 12,
+                                          "alignItems": "center",
+                                          "justifyContent": "center",
+                                          "children": [
+                                            {
+                                              "id": "rank3Number",
+                                              "type": "text",
+                                              "name": "排名数字",
+                                              "content": "3",
+                                              "fontSize": 12,
+                                              "fontWeight": "bold",
+                                              "fill": "#FFFFFF"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "id": "rank3Name",
+                                          "type": "text",
+                                          "name": "机构名称",
+                                          "content": "快捷商务咨询有限公司",
+                                          "fontSize": 14,
+                                          "fill": "#475569"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "rank3Score",
+                                      "type": "text",
+                                      "name": "得分",
+                                      "content": "94.8分",
+                                      "fontSize": 14,
+                                      "fontWeight": "600",
+                                      "fill": "#64748B"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "rankItem4",
+                                  "type": "frame",
+                                  "name": "第四名",
+                                  "layout": "horizontal",
+                                  "width": "fill_container",
+                                  "height": 44,
+                                  "fill": "transparent",
+                                  "padding": [16, 0],
+                                  "alignItems": "center",
+                                  "justifyContent": "space_between",
+                                  "children": [
+                                    {
+                                      "id": "rankItem4Left",
+                                      "type": "frame",
+                                      "name": "左侧",
+                                      "layout": "horizontal",
+                                      "width": "fit_content",
+                                      "height": "fit_content",
+                                      "fill": "transparent",
+                                      "gap": 12,
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "id": "rank4Badge",
+                                          "type": "frame",
+                                          "name": "排名徽章",
+                                          "width": 24,
+                                          "height": 24,
+                                          "fill": "#E2E8F0",
+                                          "cornerRadius": 12,
+                                          "alignItems": "center",
+                                          "justifyContent": "center",
+                                          "children": [
+                                            {
+                                              "id": "rank4Number",
+                                              "type": "text",
+                                              "name": "排名数字",
+                                              "content": "4",
+                                              "fontSize": 12,
+                                              "fontWeight": "bold",
+                                              "fill": "#64748B"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "id": "rank4Name",
+                                          "type": "text",
+                                          "name": "机构名称",
+                                          "content": "优创企业管理咨询",
+                                          "fontSize": 14,
+                                          "fill": "#475569"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "rank4Score",
+                                      "type": "text",
+                                      "name": "得分",
+                                      "content": "93.5分",
+                                      "fontSize": 14,
+                                      "fontWeight": "600",
+                                      "fill": "#64748B"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "rankItem5",
+                                  "type": "frame",
+                                  "name": "第五名",
+                                  "layout": "horizontal",
+                                  "width": "fill_container",
+                                  "height": 44,
+                                  "fill": "transparent",
+                                  "padding": [16, 0],
+                                  "alignItems": "center",
+                                  "justifyContent": "space_between",
+                                  "children": [
+                                    {
+                                      "id": "rankItem5Left",
+                                      "type": "frame",
+                                      "name": "左侧",
+                                      "layout": "horizontal",
+                                      "width": "fit_content",
+                                      "height": "fit_content",
+                                      "fill": "transparent",
+                                      "gap": 12,
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "id": "rank5Badge",
+                                          "type": "frame",
+                                          "name": "排名徽章",
+                                          "width": 24,
+                                          "height": 24,
+                                          "fill": "#E2E8F0",
+                                          "cornerRadius": 12,
+                                          "alignItems": "center",
+                                          "justifyContent": "center",
+                                          "children": [
+                                            {
+                                              "id": "rank5Number",
+                                              "type": "text",
+                                              "name": "排名数字",
+                                              "content": "5",
+                                              "fontSize": 12,
+                                              "fontWeight": "bold",
+                                              "fill": "#64748B"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "id": "rank5Name",
+                                          "type": "text",
+                                          "name": "机构名称",
+                                          "content": "恒信商务代理中心",
+                                          "fontSize": 14,
+                                          "fill": "#475569"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "rank5Score",
+                                      "type": "text",
+                                      "name": "得分",
+                                      "content": "92.1分",
+                                      "fontSize": 14,
+                                      "fontWeight": "600",
+                                      "fill": "#64748B"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

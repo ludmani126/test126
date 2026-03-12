@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>监管平台</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#F0F2F5] h-screen overflow-hidden flex">
+    <!-- 左侧导航 -->
+    <aside class="w-[200px] bg-[#001529] flex flex-col flex-shrink-0">
+        <div class="h-16 bg-[#002140] flex items-center px-5">
+            <div class="w-8 h-8 bg-[#1890FF] rounded flex items-center justify-center mr-3">
+                <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <span class="text-white text-lg font-semibold">监管平台</span>
+        </div>
+        <nav class="flex-1 py-4 overflow-y-auto">
+            <div class="mx-2 rounded px-4 py-3 cursor-pointer flex items-center text-[#A6ADB4] text-sm">
+                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+                中介机构信息查询
+            </div>
+            <div class="mx-2 rounded px-4 py-3 cursor-pointer flex items-center text-[#A6ADB4] text-sm">
+                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                部门评价信息查询
+            </div>
+            <div class="mx-2 rounded px-4 py-3 cursor-pointer flex items-center text-[#A6ADB4] text-sm">
+                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+                评价考核发起
+            </div>
+            <div class="mx-2 rounded px-4 py-3 cursor-pointer flex items-center bg-[#E6F7FF] text-[#1890FF] text-sm">
+                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+                中介机构评价统计
+            </div>
+            <div class="mx-2 rounded px-4 py-3 cursor-pointer flex items-center text-[#A6ADB4] text-sm mt-2">
+                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+                培训数据管理
+            </div>
+            <div class="mx-2 rounded px-4 py-3 cursor-pointer flex items-center text-[#A6ADB4] text-sm mt-2">
+                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 10h16M4 14h16M4 18h16"/></svg>
+                字典管理
+            </div>
+        </nav>
+    </aside>
+
+    <!-- 主内容区 -->
+    <main class="flex-1 flex flex-col overflow-hidden">
+        <header class="h-16 bg-white flex items-center justify-between px-6 shadow-sm flex-shrink-0">
+            <div class="flex items-center">
+                <button class="p-2 text-[#8C8C8C] mr-4"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+                <div class="flex items-center gap-2"><div class="w-2 h-2 bg-[#1890FF] rounded"></div><h1 class="text-sm font-medium">首页</h1></div>
+            </div>
+            <div class="flex items-center gap-4">
+                <button class="p-2 text-[#8C8C8C]"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"/></svg></button>
+                <div class="w-8 h-8 bg-[#1890FF] rounded-full flex items-center justify-center"><span class="text-white text-sm font-medium">刘</span></div>
+            </div>
+        </header>
+
+        <div class="flex-1 overflow-y-auto p-6">
+            <!-- 数据卡片 -->
+            <div class="grid grid-cols-5 gap-4 mb-6">
+                <div class="bg-white rounded-lg p-5">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-sm text-[#8C8C8C]">入驻企业</span>
+                        <div class="w-10 h-10 bg-[#E6F7FF] rounded-lg flex items-center justify-center"><svg class="w-5 h-5 text-[#1890FF]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg></div>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div><div class="flex items-baseline gap-1"><span class="text-2xl font-bold">9,088</span><span class="text-xs text-[#8C8C8C]">家</span></div><p class="text-xs text-[#BFBFBF] mt-1">已认证</p></div>
+                        <div class="w-px h-10 bg-[#E8E8E8]"></div>
+                        <div><div class="flex items-baseline gap-1"><span class="text-2xl font-bold">1,080</span><span class="text-xs text-[#8C8C8C]">家</span></div><p class="text-xs text-[#BFBFBF] mt-1">待认证</p></div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg p-5">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-sm text-[#8C8C8C]">入驻个人</span>
+                        <div class="w-10 h-10 bg-[#F6FFED] rounded-lg flex items-center justify-center"><svg class="w-5 h-5 text-[#52C41A]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg></div>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div><div class="flex items-baseline gap-1"><span class="text-2xl font-bold">9,088</span><span class="text-xs text-[#8C8C8C]">家</span></div><p class="text-xs text-[#BFBFBF] mt-1">已认证</p></div>
+                        <div class="w-px h-10 bg-[#E8E8E8]"></div>
+                        <div><div class="flex items-baseline gap-1"><span class="text-2xl font-bold">1,080</span><span class="text-xs text-[#8C8C8C]">家</span></div><p class="text-xs text-[#BFBFBF] mt-1">待认证</p></div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg p-5">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-sm text-[#8C8C8C]">发布岗位</span>
+                        <div class="w-10 h-10 bg-[#E6FFFB] rounded-lg flex items-center justify-center"><svg class="w-5 h-5 text-[#13C2C2]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/></svg></div>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div><div class="flex items-baseline gap-1"><span class="text-2xl font-bold">9,088</span><span class="text-xs text-[#8C8C8C]">家</span></div><p class="text-xs text-[#BFBFBF] mt-1">已认证</p></div>
+                        <div class="w-px h-10 bg-[#E8E8E8]"></div>
+                        <div><div class="flex items-baseline gap-1"><span class="text-2xl font-bold">1,080</span><span class="text-xs text-[#8C8C8C]">家</span></div><p class="text-xs text-[#BFBFBF] mt-1">待认证</p></div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg p-5">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-sm text-[#8C8C8C]">求职员工</span>
+                        <div class="w-10 h-10 bg-[#F0F5FF] rounded-lg flex items-center justify-center"><svg class="w-5 h-5 text-[#597EF7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a4 4 0 11-8 0 4 4 0 018 0z"/></svg></div>
+                    </div>
+                    <div><div class="flex items-baseline gap-1"><span class="text-2xl font-bold">9,088</span><span class="text-xs text-[#8C8C8C]">家</span></div><p class="text-xs text-[#BFBFBF] mt-1">已认证</p></div>
+                </div>
+                <div class="bg-white rounded-lg p-5">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-sm text-[#8C8C8C]">已录用员工</span>
+                        <div class="w-10 h-10 bg-[#FFF7E6] rounded-lg flex items-center justify-center"><svg class="w-5 h-5 text-[#FAAD14]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div>
+                    </div>
+                    <div><div class="flex items-baseline gap-1"><span class="text-2xl font-bold">9,088</span><span class="text-xs text-[#8C8C8C]">家</span></div><p class="text-xs text-[#BFBFBF] mt-1">已认证</p></div>
+                </div>
+            </div>
+
+            <!-- 图表区域 -->
+            <div class="flex gap-4">
+                <div class="flex-1 flex flex-col gap-4">
+                    <div class="bg-white rounded-lg p-5" style="height: 300px;">
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 class="text-sm font-medium">乡镇企业/个人数量统计</h3>
+                            <div class="flex gap-4">
+                                <div class="flex items-center gap-2"><div class="w-2 h-2 bg-[#69C0FF] rounded-full"></div><span class="text-xs text-[#8C8C8C]">企业</span></div>
+                                <div class="flex items-center gap-2"><div class="w-2 h-2 bg-[#1890FF] rounded-full"></div><span class="text-xs text-[#8C8C8C]">个人</span></div>
+                            </div>
+                        </div>
+                        <div class="h-[220px] flex items-end gap-2 px-4" id="barChart1">
+                            <!-- 柱状图将通过 CSS 生成 -->
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg p-5" style="height: 300px;">
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 class="text-sm font-medium">乡镇全职/零工数量统计</h3>
+                            <div class="flex gap-4">
+                                <div class="flex items-center gap-2"><div class="w-2 h-2 bg-[#FFD591] rounded-full"></div><span class="text-xs text-[#8C8C8C]">全职</span></div>
+                                <div class="flex items-center gap-2"><div class="w-2 h-2 bg-[#FA8C16] rounded-full"></div><span class="text-xs text-[#8C8C8C]">零工</span></div>
+                            </div>
+                        </div>
+                        <div class="h-[220px] flex items-end gap-2 px-4" id="barChart2">
+                            <!-- 柱状图将通过 CSS 生成 -->
+                        </div>
+                    </div>
+                </div>
+                <div class="w-[380px] flex flex-col gap-4">
+                    <div class="bg-white rounded-lg p-5" style="height: 240px;">
+                        <h3 class="text-sm font-medium mb-4">职位类型占比统计</h3>
+                        <div class="flex items-center h-[180px]">
+                            <div class="relative w-[140px] h-[140px] flex-shrink-0" id="pieChart1">
+                                <!-- 环形图将通过 SVG 生成 -->
+                            </div>
+                            <div class="flex-1 ml-4 space-y-2">
+                                <div class="flex items-center gap-2"><div class="w-2 h-2 bg-[#1890FF] rounded-sm"></div><span class="text-xs text-[#8C8C8C]">类型 1 45%</span></div>
+                                <div class="flex items-center gap-2"><div class="w-2 h-2 bg-[#69C0FF] rounded-sm"></div><span class="text-xs text-[#8C8C8C]">类型 2 21%</span></div>
+                                <div class="flex items-center gap-2"><div class="w-2 h-2 bg-[#B7EB8F] rounded-sm"></div><span class="text-xs text-[#8C8C8C]">类型 3 24%</span></div>
+                                <div class="flex items-center gap-2"><div class="w-2 h-2 bg-[#FFD666] rounded-sm"></div><span class="text-xs text-[#8C8C8C]">类型 4 8%</span></div>
+                                <div class="flex items-center gap-2"><div class="w-2 h-2 bg-[#FF9C6E] rounded-sm"></div><span class="text-xs text-[#8C8C8C]">类型 5 4%</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg p-5" style="height: 240px;">
+                        <h3 class="text-sm font-medium mb-4">投递/录用占比统计</h3>
+                        <div class="flex items-center h-[180px]">
+                            <div class="relative w-[140px] h-[140px] flex-shrink-0" id="pieChart2">
+                                <!-- 环形图将通过 SVG 生成 -->
+                            </div>
+                            <div class="flex-1 ml-4 space-y-2">
+                                <div class="flex items-center gap-2"><div class="w-2 h-2 bg-[#1890FF] rounded-sm"></div><span class="text-xs text-[#8C8C8C]">已投递 45%</span></div>
+                                <div class="flex items-center gap-2"><div class="w-2 h-2 bg-[#36CFC9] rounded-sm"></div><span class="text-xs text-[#8C8C8C]">已录用 24%</span></div>
+                                <div class="flex items-center gap-2"><div class="w-2 h-2 bg-[#73D13D] rounded-sm"></div><span class="text-xs text-[#8C8C8C]">已完成 21%</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // 生成柱状图数据
+        const bar1Data = [
+            {qy: 120, gr: 170}, {qy: 180, gr: 240}, {qy: 250, gr: 350},
+            {qy: 60, gr: 90}, {qy: 170, gr: 230}, {qy: 210, gr: 300},
+            {qy: 140, gr: 200}, {qy: 100, gr: 150}, {qy: 190, gr: 270},
+            {qy: 230, gr: 400}
+        ];
+        const bar2Data = [
+            {zq: 200, lg: 250}, {zq: 280, lg: 350}, {zq: 180, lg: 220},
+            {zq: 100, lg: 140}, {zq: 150, lg: 200}, {zq: 220, lg: 280},
+            {zq: 160, lg: 200}, {zq: 120, lg: 160}, {zq: 240, lg: 300},
+            {zq: 180, lg: 220}
+        ];
+        const maxVal = 500;
+
+        // 生成柱状图 1
+        const chart1Html = bar1Data.map((item, i) => {
+            const h1 = (item.qy / maxVal) * 100;
+            const h2 = (item.gr / maxVal) * 100;
+            return `<div class="flex-1 flex flex-col justify-end items-center gap-1 h-full">
+                <div class="w-full max-w-[20px] bg-[#69C0FF] rounded-t" style="height: ${h1}%"></div>
+                <div class="w-full max-w-[20px] bg-[#1890FF] rounded-t" style="height: ${h2}%"></div>
+            </div>`;
+        }).join('');
+        document.getElementById('barChart1').innerHTML = chart1Html;
+
+        // 生成柱状图 2
+        const chart2Html = bar2Data.map((item, i) => {
+            const h1 = (item.zq / maxVal) * 100;
+            const h2 = (item.lg / maxVal) * 100;
+            return `<div class="flex-1 flex flex-col justify-end items-center gap-1 h-full">
+                <div class="w-full max-w-[20px] bg-[#FFD591] rounded-t" style="height: ${h1}%"></div>
+                <div class="w-full max-w-[20px] bg-[#FA8C16] rounded-t" style="height: ${h2}%"></div>
+            </div>`;
+        }).join('');
+        document.getElementById('barChart2').innerHTML = chart2Html;
+
+        // 生成环形图 SVG
+        function createDonutChart(data, colors, size) {
+            const radius = size / 2;
+            const innerRadius = radius * 0.65;
+            const circumference = 2 * Math.PI * radius;
+            let offset = 0;
+            
+            let segments = data.map((value, i) => {
+                const strokeDasharray = `${(value / 100) * circumference} ${circumference}`;
+                const strokeDashoffset = -offset;
+                offset += (value / 100) * circumference;
+                
+                return `<circle cx="${radius}" cy="${radius}" r="${radius}" 
+                    fill="none" stroke="${colors[i]}" stroke-width="${size * 0.3}"
+                    stroke-dasharray="${strokeDasharray}" stroke-dashoffset="${strokeDashoffset}"
+                    transform="rotate(-90 ${radius} ${radius})"/>`;
+            }).join('');
+
+            return `<svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}">
+                ${segments}
+            </svg>`;
+        }
+
+        // 环形图 1
+        document.getElementById('pieChart1').innerHTML = createDonutChart(
+            [45, 21, 24, 8, 4],
+            ['#1890FF', '#69C0FF', '#B7EB8F', '#FFD666', '#FF9C6E'],
+            140
+        );
+
+        // 环形图 2
+        document.getElementById('pieChart2').innerHTML = createDonutChart(
+            [45, 24, 21],
+            ['#1890FF', '#36CFC9', '#73D13D'],
+            140
+        );
+    </script>
+</body>
+</html>

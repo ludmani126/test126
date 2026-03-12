@@ -1,0 +1,725 @@
+{
+  "version": "1.0.0",
+  "children": [
+    {
+      "id": "mainContainer",
+      "type": "frame",
+      "name": "代办业务监管平台仪表盘",
+      "layout": "vertical",
+      "width": "fill_container",
+      "height": "fill_container",
+      "children": [
+        {
+          "id": "topNav",
+          "type": "frame",
+          "name": "顶部导航栏",
+          "layout": "horizontal",
+          "height": 60,
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "padding": [0, 24],
+          "alignItems": "center",
+          "justifyContent": "space_between",
+          "children": [
+            {
+              "id": "title",
+              "type": "text",
+              "name": "平台标题",
+              "content": "代办业务监管平台",
+              "fontSize": 20,
+              "fontWeight": "bold",
+              "fill": "#1A1A2E"
+            },
+            {
+              "id": "userInfo",
+              "type": "text",
+              "name": "用户信息",
+              "content": "管理员",
+              "fontSize": 14,
+              "fill": "#666666"
+            }
+          ]
+        },
+        {
+          "id": "contentArea",
+          "type": "frame",
+          "name": "主内容区域",
+          "layout": "horizontal",
+          "width": "fill_container",
+          "height": "fill_container",
+          "children": [
+            {
+              "id": "leftNav",
+              "type": "frame",
+              "name": "左侧导航菜单",
+              "layout": "vertical",
+              "width": 240,
+              "height": "fill_container",
+              "fill": "#1A1A2E",
+              "padding": [20, 0],
+              "gap": 8,
+              "children": [
+                {
+                  "id": "navTitle1",
+                  "type": "text",
+                  "name": "监管账户管理标题",
+                  "content": "监管账户管理",
+                  "fontSize": 16,
+                  "fontWeight": "bold",
+                  "fill": "#FFFFFF"
+                },
+                {
+                  "id": "menu1",
+                  "type": "text",
+                  "name": "菜单1",
+                  "content": "部门评价机制管理",
+                  "fontSize": 14,
+                  "fill": "#409EFF"
+                },
+                {
+                  "id": "menu2",
+                  "type": "text",
+                  "name": "菜单2",
+                  "content": "中介机构信息查询",
+                  "fontSize": 14,
+                  "fill": "#A0A0A0"
+                },
+                {
+                  "id": "menu3",
+                  "type": "text",
+                  "name": "菜单3",
+                  "content": "部门评价信息查询",
+                  "fontSize": 14,
+                  "fill": "#A0A0A0"
+                },
+                {
+                  "id": "menu4",
+                  "type": "text",
+                  "name": "菜单4",
+                  "content": "评价考核及返",
+                  "fontSize": 14,
+                  "fill": "#A0A0A0"
+                },
+                {
+                  "id": "menu5",
+                  "type": "text",
+                  "name": "菜单5",
+                  "content": "中介机构评价统计",
+                  "fontSize": 14,
+                  "fill": "#A0A0A0"
+                },
+                {
+                  "id": "navTitle2",
+                  "type": "text",
+                  "name": "培训数据管理标题",
+                  "content": "培训数据管理",
+                  "fontSize": 16,
+                  "fontWeight": "bold",
+                  "fill": "#FFFFFF"
+                },
+                {
+                  "id": "menu6",
+                  "type": "text",
+                  "name": "菜单6",
+                  "content": "培训数据管理",
+                  "fontSize": 14,
+                  "fill": "#A0A0A0"
+                },
+                {
+                  "id": "navTitle3",
+                  "type": "text",
+                  "name": "字典管理标题",
+                  "content": "字典管理",
+                  "fontSize": 16,
+                  "fontWeight": "bold",
+                  "fill": "#FFFFFF"
+                },
+                {
+                  "id": "menu7",
+                  "type": "text",
+                  "name": "菜单7",
+                  "content": "字典管理",
+                  "fontSize": 14,
+                  "fill": "#A0A0A0"
+                }
+              ]
+            },
+            {
+              "id": "mainContent",
+              "type": "frame",
+              "name": "主内容区",
+              "layout": "vertical",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "#F5F7FA",
+              "padding": 24,
+              "gap": 24,
+              "children": [
+                {
+                  "id": "statsArea",
+                  "type": "frame",
+                  "name": "统计卡片区域",
+                  "layout": "horizontal",
+                  "width": "fill_container",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "id": "card1",
+                      "type": "frame",
+                      "name": "代办机构卡片",
+                      "layout": "horizontal",
+                      "width": "fill_container",
+                      "height": 100,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 8,
+                      "padding": 20,
+                      "alignItems": "center",
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "id": "card1Icon",
+                          "type": "frame",
+                          "name": "代办机构图标",
+                          "width": 60,
+                          "height": 60,
+                          "fill": "#E6F4FF",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "id": "card1Text",
+                          "type": "frame",
+                          "name": "代办机构文字",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "id": "card1Title",
+                              "type": "text",
+                              "name": "代办机构标题",
+                              "content": "代办机构",
+                              "fontSize": 14,
+                              "fill": "#666666"
+                            },
+                            {
+                              "id": "card1Num",
+                              "type": "text",
+                              "name": "代办机构数字",
+                              "content": "9,088家",
+                              "fontSize": 24,
+                              "fontWeight": "bold",
+                              "fill": "#1A1A2E"
+                            },
+                            {
+                              "id": "card1New",
+                              "type": "text",
+                              "name": "代办机构新增",
+                              "content": "今日新增 83家",
+                              "fontSize": 12,
+                              "fill": "#409EFF"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "card2",
+                      "type": "frame",
+                      "name": "代办人员卡片",
+                      "layout": "horizontal",
+                      "width": "fill_container",
+                      "height": 100,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 8,
+                      "padding": 20,
+                      "alignItems": "center",
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "id": "card2Icon",
+                          "type": "frame",
+                          "name": "代办人员图标",
+                          "width": 60,
+                          "height": 60,
+                          "fill": "#E6FFFA",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "id": "card2Text",
+                          "type": "frame",
+                          "name": "代办人员文字",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "id": "card2Title",
+                              "type": "text",
+                              "name": "代办人员标题",
+                              "content": "代办人员",
+                              "fontSize": 14,
+                              "fill": "#666666"
+                            },
+                            {
+                              "id": "card2Num",
+                              "type": "text",
+                              "name": "代办人员数字",
+                              "content": "1,062人",
+                              "fontSize": 24,
+                              "fontWeight": "bold",
+                              "fill": "#1A1A2E"
+                            },
+                            {
+                              "id": "card2New",
+                              "type": "text",
+                              "name": "代办人员新增",
+                              "content": "今日新增 101人",
+                              "fontSize": 12,
+                              "fill": "#67C23A"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "card3",
+                      "type": "frame",
+                      "name": "代办业务卡片",
+                      "layout": "horizontal",
+                      "width": "fill_container",
+                      "height": 100,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 8,
+                      "padding": 20,
+                      "alignItems": "center",
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "id": "card3Icon",
+                          "type": "frame",
+                          "name": "代办业务图标",
+                          "width": 60,
+                          "height": 60,
+                          "fill": "#E6F7FF",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "id": "card3Text",
+                          "type": "frame",
+                          "name": "代办业务文字",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "id": "card3Title",
+                              "type": "text",
+                              "name": "代办业务标题",
+                              "content": "代办业务",
+                              "fontSize": 14,
+                              "fill": "#666666"
+                            },
+                            {
+                              "id": "card3Num",
+                              "type": "text",
+                              "name": "代办业务数字",
+                              "content": "1,081个",
+                              "fontSize": 24,
+                              "fontWeight": "bold",
+                              "fill": "#1A1A2E"
+                            },
+                            {
+                              "id": "card3New",
+                              "type": "text",
+                              "name": "代办业务新增",
+                              "content": "今日新增 180个",
+                              "fontSize": 12,
+                              "fill": "#00BCD4"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "card4",
+                      "type": "frame",
+                      "name": "投诉举报卡片",
+                      "layout": "horizontal",
+                      "width": "fill_container",
+                      "height": 100,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 8,
+                      "padding": 20,
+                      "alignItems": "center",
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "id": "card4Icon",
+                          "type": "frame",
+                          "name": "投诉举报图标",
+                          "width": 60,
+                          "height": 60,
+                          "fill": "#FFF4E6",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "id": "card4Text",
+                          "type": "frame",
+                          "name": "投诉举报文字",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "id": "card4Title",
+                              "type": "text",
+                              "name": "投诉举报标题",
+                              "content": "投诉举报",
+                              "fontSize": 14,
+                              "fill": "#666666"
+                            },
+                            {
+                              "id": "card4Num",
+                              "type": "text",
+                              "name": "投诉举报数字",
+                              "content": "9,084件",
+                              "fontSize": 24,
+                              "fontWeight": "bold",
+                              "fill": "#1A1A2E"
+                            },
+                            {
+                              "id": "card4New",
+                              "type": "text",
+                              "name": "投诉举报新增",
+                              "content": "今日新增 1,080件",
+                              "fontSize": 12,
+                              "fill": "#E6A23C"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "chartArea",
+                  "type": "frame",
+                  "name": "图表区域",
+                  "layout": "horizontal",
+                  "width": "fill_container",
+                  "height": 400,
+                  "gap": 20,
+                  "children": [
+                    {
+                      "id": "agencyChart",
+                      "type": "frame",
+                      "name": "代办机构数量柱状图",
+                      "layout": "vertical",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 8,
+                      "padding": 16,
+                      "gap": 16,
+                      "children": [
+                        {
+                          "id": "agencyChartTitle",
+                          "type": "text",
+                          "name": "代办机构数量标题",
+                          "content": "代办机构数量 (1-12月)",
+                          "fontSize": 14,
+                          "fontWeight": "bold",
+                          "fill": "#303133"
+                        },
+                        {
+                          "id": "agencyChartContent",
+                          "type": "frame",
+                          "name": "代办机构柱状图",
+                          "layout": "horizontal",
+                          "alignItems": "end",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "gap": 8,
+                          "children": [
+                            {"id": "bar1_1", "type": "frame", "name": "1月去年", "width": 20, "height": 30, "fill": "#B0D4F1"},
+                            {"id": "bar1_2", "type": "frame", "name": "1月今年", "width": 20, "height": 50, "fill": "#409EFF"},
+                            {"id": "bar2_1", "type": "frame", "name": "2月去年", "width": 20, "height": 35, "fill": "#B0D4F1"},
+                            {"id": "bar2_2", "type": "frame", "name": "2月今年", "width": 20, "height": 55, "fill": "#409EFF"},
+                            {"id": "bar3_1", "type": "frame", "name": "3月去年", "width": 20, "height": 40, "fill": "#B0D4F1"},
+                            {"id": "bar3_2", "type": "frame", "name": "3月今年", "width": 20, "height": 65, "fill": "#409EFF"},
+                            {"id": "bar4_1", "type": "frame", "name": "4月去年", "width": 20, "height": 45, "fill": "#B0D4F1"},
+                            {"id": "bar4_2", "type": "frame", "name": "4月今年", "width": 20, "height": 70, "fill": "#409EFF"},
+                            {"id": "bar5_1", "type": "frame", "name": "5月去年", "width": 20, "height": 50, "fill": "#B0D4F1"},
+                            {"id": "bar5_2", "type": "frame", "name": "5月今年", "width": 20, "height": 80, "fill": "#409EFF"},
+                            {"id": "bar6_1", "type": "frame", "name": "6月去年", "width": 20, "height": 55, "fill": "#B0D4F1"},
+                            {"id": "bar6_2", "type": "frame", "name": "6月今年", "width": 20, "height": 85, "fill": "#409EFF"},
+                            {"id": "bar7_1", "type": "frame", "name": "7月去年", "width": 20, "height": 60, "fill": "#B0D4F1"},
+                            {"id": "bar7_2", "type": "frame", "name": "7月今年", "width": 20, "height": 90, "fill": "#409EFF"},
+                            {"id": "bar8_1", "type": "frame", "name": "8月去年", "width": 20, "height": 65, "fill": "#B0D4F1"},
+                            {"id": "bar8_2", "type": "frame", "name": "8月今年", "width": 20, "height": 95, "fill": "#409EFF"},
+                            {"id": "bar9_1", "type": "frame", "name": "9月去年", "width": 20, "height": 70, "fill": "#B0D4F1"},
+                            {"id": "bar9_2", "type": "frame", "name": "9月今年", "width": 20, "height": 100, "fill": "#409EFF"},
+                            {"id": "bar10_1", "type": "frame", "name": "10月去年", "width": 20, "height": 75, "fill": "#B0D4F1"},
+                            {"id": "bar10_2", "type": "frame", "name": "10月今年", "width": 20, "height": 110, "fill": "#409EFF"},
+                            {"id": "bar11_1", "type": "frame", "name": "11月去年", "width": 20, "height": 80, "fill": "#B0D4F1"},
+                            {"id": "bar11_2", "type": "frame", "name": "11月今年", "width": 20, "height": 120, "fill": "#409EFF"},
+                            {"id": "bar12_1", "type": "frame", "name": "12月去年", "width": 20, "height": 85, "fill": "#B0D4F1"},
+                            {"id": "bar12_2", "type": "frame", "name": "12月今年", "width": 20, "height": 130, "fill": "#409EFF"}
+                          ]
+                        },
+                        {
+                          "id": "chartLegend1",
+                          "type": "frame",
+                          "name": "图例1",
+                          "layout": "horizontal",
+                          "gap": 20,
+                          "children": [
+                            {"id": "legend1_1", "type": "frame", "name": "去年", "width": 12, "height": 12, "fill": "#B0D4F1"},
+                            {"id": "legend1_2", "type": "text", "name": "去年文字", "content": "去年", "fontSize": 12, "fill": "#909399"},
+                            {"id": "legend1_3", "type": "frame", "name": "今年", "width": 12, "height": 12, "fill": "#409EFF"},
+                            {"id": "legend1_4", "type": "text", "name": "今年文字", "content": "今年", "fontSize": 12, "fill": "#909399"}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "pieChart",
+                      "type": "frame",
+                      "name": "业务种类占比环形图",
+                      "layout": "vertical",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 8,
+                      "padding": 16,
+                      "gap": 16,
+                      "children": [
+                        {
+                          "id": "pieChartTitle",
+                          "type": "text",
+                          "name": "业务种类占比标题",
+                          "content": "业务种类占比统计",
+                          "fontSize": 14,
+                          "fontWeight": "bold",
+                          "fill": "#303133"
+                        },
+                        {
+                          "id": "pieChartCenter",
+                          "type": "frame",
+                          "name": "环形图中心区域",
+                          "layout": "vertical",
+                          "alignItems": "center",
+                          "justifyContent": "center",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "children": [
+                            {"id": "pieNum", "type": "text", "name": "总数", "content": "364", "fontSize": 32, "fontWeight": "bold", "fill": "#303133"},
+                            {"id": "pieLabel", "type": "text", "name": "业务总数", "content": "业务总数", "fontSize": 12, "fill": "#909399"}
+                          ]
+                        },
+                        {
+                          "id": "pieLegend",
+                          "type": "frame",
+                          "name": "饼图图例",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {"id": "legendItem1", "type": "frame", "name": "个体设立", "layout": "horizontal", "gap": 8, "children": [{"id": "legendColor1", "type": "frame", "name": "色块1", "width": 12, "height": 12, "fill": "#409EFF"}, {"id": "legendText1", "type": "text", "name": "个体设立", "content": "个体设立 40%", "fontSize": 12, "fill": "#303133"}]},
+                            {"id": "legendItem2", "type": "frame", "name": "公司设立", "layout": "horizontal", "gap": 8, "children": [{"id": "legendColor2", "type": "frame", "name": "色块2", "width": 12, "height": 12, "fill": "#67C23A"}, {"id": "legendText2", "type": "text", "name": "公司设立", "content": "公司设立 21%", "fontSize": 12, "fill": "#303133"}]},
+                            {"id": "legendItem3", "type": "frame", "name": "个体注销", "layout": "horizontal", "gap": 8, "children": [{"id": "legendColor3", "type": "frame", "name": "色块3", "width": 12, "height": 12, "fill": "#E6A23C"}, {"id": "legendText3", "type": "text", "name": "个体注销", "content": "个体注销 24%", "fontSize": 12, "fill": "#303133"}]},
+                            {"id": "legendItem4", "type": "frame", "name": "公司变更", "layout": "horizontal", "gap": 8, "children": [{"id": "legendColor4", "type": "frame", "name": "色块4", "width": 12, "height": 12, "fill": "#909399"}, {"id": "legendText4", "type": "text", "name": "公司变更", "content": "公司变更 15%", "fontSize": 12, "fill": "#303133"}]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "staffChart",
+                      "type": "frame",
+                      "name": "代办人员数量柱状图",
+                      "layout": "vertical",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 8,
+                      "padding": 16,
+                      "gap": 16,
+                      "children": [
+                        {
+                          "id": "staffChartTitle",
+                          "type": "text",
+                          "name": "代办人员数量标题",
+                          "content": "代办人员数量 (1-12月)",
+                          "fontSize": 14,
+                          "fontWeight": "bold",
+                          "fill": "#303133"
+                        },
+                        {
+                          "id": "staffChartContent",
+                          "type": "frame",
+                          "name": "代办人员柱状图",
+                          "layout": "horizontal",
+                          "alignItems": "end",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "gap": 8,
+                          "children": [
+                            {"id": "staffBar1_1", "type": "frame", "name": "1月去年", "width": 20, "height": 25, "fill": "#F5C7B8"},
+                            {"id": "staffBar1_2", "type": "frame", "name": "1月今年", "width": 20, "height": 40, "fill": "#E6A23C"},
+                            {"id": "staffBar2_1", "type": "frame", "name": "2月去年", "width": 20, "height": 30, "fill": "#F5C7B8"},
+                            {"id": "staffBar2_2", "type": "frame", "name": "2月今年", "width": 20, "height": 45, "fill": "#E6A23C"},
+                            {"id": "staffBar3_1", "type": "frame", "name": "3月去年", "width": 20, "height": 35, "fill": "#F5C7B8"},
+                            {"id": "staffBar3_2", "type": "frame", "name": "3月今年", "width": 20, "height": 55, "fill": "#E6A23C"},
+                            {"id": "staffBar4_1", "type": "frame", "name": "4月去年", "width": 20, "height": 40, "fill": "#F5C7B8"},
+                            {"id": "staffBar4_2", "type": "frame", "name": "4月今年", "width": 20, "height": 60, "fill": "#E6A23C"},
+                            {"id": "staffBar5_1", "type": "frame", "name": "5月去年", "width": 20, "height": 45, "fill": "#F5C7B8"},
+                            {"id": "staffBar5_2", "type": "frame", "name": "5月今年", "width": 20, "height": 70, "fill": "#E6A23C"},
+                            {"id": "staffBar6_1", "type": "frame", "name": "6月去年", "width": 20, "height": 50, "fill": "#F5C7B8"},
+                            {"id": "staffBar6_2", "type": "frame", "name": "6月今年", "width": 20, "height": 75, "fill": "#E6A23C"},
+                            {"id": "staffBar7_1", "type": "frame", "name": "7月去年", "width": 20, "height": 55, "fill": "#F5C7B8"},
+                            {"id": "staffBar7_2", "type": "frame", "name": "7月今年", "width": 20, "height": 80, "fill": "#E6A23C"},
+                            {"id": "staffBar8_1", "type": "frame", "name": "8月去年", "width": 20, "height": 60, "fill": "#F5C7B8"},
+                            {"id": "staffBar8_2", "type": "frame", "name": "8月今年", "width": 20, "height": 85, "fill": "#E6A23C"},
+                            {"id": "staffBar9_1", "type": "frame", "name": "9月去年", "width": 20, "height": 65, "fill": "#F5C7B8"},
+                            {"id": "staffBar9_2", "type": "frame", "name": "9月今年", "width": 20, "height": 90, "fill": "#E6A23C"},
+                            {"id": "staffBar10_1", "type": "frame", "name": "10月去年", "width": 20, "height": 70, "fill": "#F5C7B8"},
+                            {"id": "staffBar10_2", "type": "frame", "name": "10月今年", "width": 20, "height": 100, "fill": "#E6A23C"},
+                            {"id": "staffBar11_1", "type": "frame", "name": "11月去年", "width": 20, "height": 75, "fill": "#F5C7B8"},
+                            {"id": "staffBar11_2", "type": "frame", "name": "11月今年", "width": 20, "height": 110, "fill": "#E6A23C"},
+                            {"id": "staffBar12_1", "type": "frame", "name": "12月去年", "width": 20, "height": 80, "fill": "#F5C7B8"},
+                            {"id": "staffBar12_2", "type": "frame", "name": "12月今年", "width": 20, "height": 120, "fill": "#E6A23C"}
+                          ]
+                        },
+                        {
+                          "id": "chartLegend2",
+                          "type": "frame",
+                          "name": "图例2",
+                          "layout": "horizontal",
+                          "gap": 20,
+                          "children": [
+                            {"id": "legend2_1", "type": "frame", "name": "去年", "width": 12, "height": 12, "fill": "#F5C7B8"},
+                            {"id": "legend2_2", "type": "text", "name": "去年文字", "content": "去年", "fontSize": 12, "fill": "#909399"},
+                            {"id": "legend2_3", "type": "frame", "name": "今年", "width": 12, "height": 12, "fill": "#E6A23C"},
+                            {"id": "legend2_4", "type": "text", "name": "今年文字", "content": "今年", "fontSize": 12, "fill": "#909399"}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "rankingList",
+                      "type": "frame",
+                      "name": "代办机构排名列表",
+                      "layout": "vertical",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 8,
+                      "padding": 16,
+                      "gap": 12,
+                      "children": [
+                        {
+                          "id": "rankingTitle",
+                          "type": "text",
+                          "name": "排名列表标题",
+                          "content": "代办机构排名 Top5",
+                          "fontSize": 14,
+                          "fontWeight": "bold",
+                          "fill": "#303133"
+                        },
+                        {
+                          "id": "ranking1",
+                          "type": "frame",
+                          "name": "第1名",
+                          "layout": "horizontal",
+                          "width": "fill_container",
+                          "height": 40,
+                          "fill": "#E6F4FF",
+                          "cornerRadius": 4,
+                          "padding": [0, 12],
+                          "alignItems": "center",
+                          "justifyContent": "space_between",
+                          "children": [
+                            {"id": "rank1", "type": "text", "name": "排名1", "content": "1", "fontSize": 14, "fontWeight": "bold", "fill": "#409EFF"},
+                            {"id": "name1", "type": "text", "name": "机构1", "content": "建湖县正华代理记账有限公司", "fontSize": 14, "fill": "#303133"},
+                            {"id": "score1", "type": "text", "name": "得分1", "content": "120分", "fontSize": 14, "fontWeight": "bold", "fill": "#409EFF"}
+                          ]
+                        },
+                        {
+                          "id": "ranking2",
+                          "type": "frame",
+                          "name": "第2名",
+                          "layout": "horizontal",
+                          "width": "fill_container",
+                          "height": 40,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 4,
+                          "padding": [0, 12],
+                          "alignItems": "center",
+                          "justifyContent": "space_between",
+                          "children": [
+                            {"id": "rank2", "type": "text", "name": "排名2", "content": "2", "fontSize": 14, "fontWeight": "bold", "fill": "#67C23A"},
+                            {"id": "name2", "type": "text", "name": "机构2", "content": "建湖县立信代理记账有限公司", "fontSize": 14, "fill": "#303133"},
+                            {"id": "score2", "type": "text", "name": "得分2", "content": "115分", "fontSize": 14, "fontWeight": "bold", "fill": "#67C23A"}
+                          ]
+                        },
+                        {
+                          "id": "ranking3",
+                          "type": "frame",
+                          "name": "第3名",
+                          "layout": "horizontal",
+                          "width": "fill_container",
+                          "height": 40,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 4,
+                          "padding": [0, 12],
+                          "alignItems": "center",
+                          "justifyContent": "space_between",
+                          "children": [
+                            {"id": "rank3", "type": "text", "name": "排名3", "content": "3", "fontSize": 14, "fontWeight": "bold", "fill": "#E6A23C"},
+                            {"id": "name3", "type": "text", "name": "机构3", "content": "建湖县生达世纪登记代理一站式代理有限公司", "fontSize": 14, "fill": "#303133", "textGrowth": "fixed-width", "width": 150},
+                            {"id": "score3", "type": "text", "name": "得分3", "content": "105分", "fontSize": 14, "fontWeight": "bold", "fill": "#E6A23C"}
+                          ]
+                        },
+                        {
+                          "id": "ranking4",
+                          "type": "frame",
+                          "name": "第4名",
+                          "layout": "horizontal",
+                          "width": "fill_container",
+                          "height": 40,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 4,
+                          "padding": [0, 12],
+                          "alignItems": "center",
+                          "justifyContent": "space_between",
+                          "children": [
+                            {"id": "rank4", "type": "text", "name": "排名4", "content": "4", "fontSize": 14, "fontWeight": "bold", "fill": "#909399"},
+                            {"id": "name4", "type": "text", "name": "机构4", "content": "建湖县代理注册代理有限公司", "fontSize": 14, "fill": "#303133"},
+                            {"id": "score4", "type": "text", "name": "得分4", "content": "90分", "fontSize": 14, "fontWeight": "bold", "fill": "#909399"}
+                          ]
+                        },
+                        {
+                          "id": "ranking5",
+                          "type": "frame",
+                          "name": "第5名",
+                          "layout": "horizontal",
+                          "width": "fill_container",
+                          "height": 40,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 4,
+                          "padding": [0, 12],
+                          "alignItems": "center",
+                          "justifyContent": "space_between",
+                          "children": [
+                            {"id": "rank5", "type": "text", "name": "排名5", "content": "5", "fontSize": 14, "fontWeight": "bold", "fill": "#909399"},
+                            {"id": "name5", "type": "text", "name": "机构5", "content": "建湖县全方位企业登记注册代理代办企业", "fontSize": 14, "fill": "#303133", "textGrowth": "fixed-width", "width": 150},
+                            {"id": "score5", "type": "text", "name": "得分5", "content": "80分", "fontSize": 14, "fontWeight": "bold", "fill": "#909399"}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

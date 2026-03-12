@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>代办业务监管平台</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: #F1F5F9;
+        }
+        .sidebar-item {
+            transition: all 0.2s ease;
+        }
+        .sidebar-item:hover {
+            background-color: rgba(59, 130, 246, 0.1);
+        }
+        .sidebar-item.active {
+            background-color: #3B82F6;
+            color: white;
+        }
+        .card-hover {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+        .rank-item:first-child {
+            background-color: #EFF6FF;
+            border-radius: 8px;
+        }
+        .scroll-hide::-webkit-scrollbar {
+            display: none;
+        }
+        .scroll-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="h-screen overflow-hidden">
+    <div class="flex h-full">
+        <!-- 左侧导航栏 -->
+        <aside class="w-64 bg-white shadow-lg flex flex-col">
+            <!-- Logo区域 -->
+            <div class="h-16 flex items-center px-6 border-b border-gray-100">
+                <div class="w-8 h-8 bg-blue-500 rounded-lg flex items-center justify-center mr-3">
+                    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                </div>
+                <span class="text-lg font-bold text-gray-800">监管平台</span>
+            </div>
+            
+            <!-- 导航菜单 -->
+            <nav class="flex-1 overflow-y-auto py-4 scroll-hide">
+                <!-- 监管账户管理 -->
+                <div class="mb-2">
+                    <div class="sidebar-item active mx-3 rounded-lg px-4 py-3 cursor-pointer">
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+                            </svg>
+                            <span class="font-medium">监管账户管理</span>
+                        </div>
+                    </div>
+                    <div class="ml-8 mt-1 space-y-1">
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-600 hover:text-blue-600 rounded-lg hover:bg-gray-50">部门评价机制管理</a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-600 hover:text-blue-600 rounded-lg hover:bg-gray-50">中介机构信息查询</a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-600 hover:text-blue-600 rounded-lg hover:bg-gray-50">部门评价信息查询</a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-600 hover:text-blue-600 rounded-lg hover:bg-gray-50">评价考核及返</a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-600 hover:text-blue-600 rounded-lg hover:bg-gray-50">中介机构评价统计</a>
+                    </div>
+                </div>
+
+                <!-- 培训数据管理 -->
+                <div class="sidebar-item mx-3 rounded-lg px-4 py-3 cursor-pointer mb-2">
+                    <div class="flex items-center text-gray-700">
+                        <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                        </svg>
+                        <span class="font-medium">培训数据管理</span>
+                    </div>
+                </div>
+
+                <!-- 字典管理 -->
+                <div class="sidebar-item mx-3 rounded-lg px-4 py-3 cursor-pointer">
+                    <div class="flex items-center text-gray-700">
+                        <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                        </svg>
+                        <span class="font-medium">字典管理</span>
+                    </div>
+                </div>
+            </nav>
+        </aside>
+
+        <!-- 主内容区 -->
+        <main class="flex-1 flex flex-col overflow-hidden">
+            <!-- 顶部导航栏 -->
+            <header class="h-16 bg-white shadow-sm flex items-center justify-between px-8">
+                <h1 class="text-xl font-bold text-gray-800">代办业务监管平台</h1>
+                <div class="flex items-center space-x-4">
+                    <button class="p-2 text-gray-500 hover:text-gray-700">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"/>
+                        </svg>
+                    </button>
+                    <div class="flex items-center space-x-3">
+                        <div class="w-8 h-8 bg-gradient-to-br from-blue-500 to-blue-600 rounded-full flex items-center justify-center text-white font-medium text-sm">
+                            管
+                        </div>
+                        <span class="text-sm text-gray-600">管理员</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- 可滚动内容区 -->
+            <div class="flex-1 overflow-y-auto p-6">
+                <!-- 数据概览卡片 -->
+                <div class="grid grid-cols-4 gap-6 mb-6">
+                    <!-- 代办机构 -->
+                    <div class="bg-white rounded-xl p-6 shadow-sm card-hover">
+                        <div class="flex items-start justify-between">
+                            <div>
+                                <p class="text-sm text-gray-500 mb-1">代办机构</p>
+                                <p class="text-2xl font-bold text-gray-800">9,088<span class="text-sm font-normal text-gray-500 ml-1">家</span></p>
+                                <p class="text-xs text-green-500 mt-2 flex items-center">
+                                    <svg class="w-3 h-3 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"/>
+                                    </svg>
+                                    今日新增 83家
+                                </p>
+                            </div>
+                            <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center">
+                                <svg class="w-6 h-6 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 代办人员 -->
+                    <div class="bg-white rounded-xl p-6 shadow-sm card-hover">
+                        <div class="flex items-start justify-between">
+                            <div>
+                                <p class="text-sm text-gray-500 mb-1">代办人员</p>
+                                <p class="text-2xl font-bold text-gray-800">1,062<span class="text-sm font-normal text-gray-500 ml-1">人</span></p>
+                                <p class="text-xs text-green-500 mt-2 flex items-center">
+                                    <svg class="w-3 h-3 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"/>
+                                    </svg>
+                                    今日新增 101人
+                                </p>
+                            </div>
+                            <div class="w-12 h-12 bg-green-50 rounded-xl flex items-center justify-center">
+                                <svg class="w-6 h-6 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 代办业务 -->
+                    <div class="bg-white rounded-xl p-6 shadow-sm card-hover">
+                        <div class="flex items-start justify-between">
+                            <div>
+                                <p class="text-sm text-gray-500 mb-1">代办业务</p>
+                                <p class="text-2xl font-bold text-gray-800">1,081<span class="text-sm font-normal text-gray-500 ml-1">个</span></p>
+                                <p class="text-xs text-green-500 mt-2 flex items-center">
+                                    <svg class="w-3 h-3 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"/>
+                                    </svg>
+                                    今日新增 180个
+                                </p>
+                            </div>
+                            <div class="w-12 h-12 bg-cyan-50 rounded-xl flex items-center justify-center">
+                                <svg class="w-6 h-6 text-cyan-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 投诉举报 -->
+                    <div class="bg-white rounded-xl p-6 shadow-sm card-hover">
+                        <div class="flex items-start justify-between">
+                            <div>
+                                <p class="text-sm text-gray-500 mb-1">投诉举报</p>
+                                <p class="text-2xl font-bold text-gray-800">9,084<span class="text-sm font-normal text-gray-500 ml-1">件</span></p>
+                                <p class="text-xs text-red-500 mt-2 flex items-center">
+                                    <svg class="w-3 h-3 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"/>
+                                    </svg>
+                                    今日新增 1,080件
+                                </p>
+                            </div>
+                            <div class="w-12 h-12 bg-orange-50 rounded-xl flex items-center justify-center">
+                                <svg class="w-6 h-6 text-orange-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 图表区域 -->
+                <div class="grid grid-cols-2 gap-6">
+                    <!-- 代办机构数量柱状图 -->
+                    <div class="bg-white rounded-xl p-6 shadow-sm">
+                        <h3 class="text-base font-semibold text-gray-800 mb-4">代办机构数量统计</h3>
+                        <div class="h-64">
+                            <canvas id="agencyChart"></canvas>
+                        </div>
+                    </div>
+
+                    <!-- 业务种类占比环形图 -->
+                    <div class="bg-white rounded-xl p-6 shadow-sm">
+                        <h3 class="text-base font-semibold text-gray-800 mb-4">业务种类占比</h3>
+                        <div class="h-64 flex items-center justify-center">
+                            <canvas id="businessChart"></canvas>
+                        </div>
+                    </div>
+
+                    <!-- 代办人员数量柱状图 -->
+                    <div class="bg-white rounded-xl p-6 shadow-sm">
+                        <h3 class="text-base font-semibold text-gray-800 mb-4">代办人员数量统计</h3>
+                        <div class="h-64">
+                            <canvas id="personnelChart"></canvas>
+                        </div>
+                    </div>
+
+                    <!-- 代办机构排名 -->
+                    <div class="bg-white rounded-xl p-6 shadow-sm">
+                        <h3 class="text-base font-semibold text-gray-800 mb-4">代办机构排名 Top5</h3>
+                        <div class="space-y-2">
+                            <!-- 第一名 -->
+                            <div class="rank-item flex items-center justify-between px-4 py-3">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-7 h-7 bg-amber-500 rounded-full flex items-center justify-center text-white text-sm font-bold">1</div>
+                                    <span class="text-sm font-semibold text-gray-800">金牌代办服务中心</span>
+                                </div>
+                                <span class="text-base font-bold text-blue-500">98.5分</span>
+                            </div>
+                            <!-- 第二名 -->
+                            <div class="flex items-center justify-between px-4 py-2">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-6 h-6 bg-gray-400 rounded-full flex items-center justify-center text-white text-xs font-bold">2</div>
+                                    <span class="text-sm text-gray-600">诚信企业服务有限公司</span>
+                                </div>
+                                <span class="text-sm font-semibold text-gray-500">96.2分</span>
+                            </div>
+                            <!-- 第三名 -->
+                            <div class="flex items-center justify-between px-4 py-2">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-6 h-6 bg-amber-700 rounded-full flex items-center justify-center text-white text-xs font-bold">3</div>
+                                    <span class="text-sm text-gray-600">快捷商务咨询有限公司</span>
+                                </div>
+                                <span class="text-sm font-semibold text-gray-500">94.8分</span>
+                            </div>
+                            <!-- 第四名 -->
+                            <div class="flex items-center justify-between px-4 py-2">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-6 h-6 bg-gray-200 rounded-full flex items-center justify-center text-gray-600 text-xs font-bold">4</div>
+                                    <span class="text-sm text-gray-600">优创企业管理咨询</span>
+                                </div>
+                                <span class="text-sm font-semibold text-gray-500">93.5分</span>
+                            </div>
+                            <!-- 第五名 -->
+                            <div class="flex items-center justify-between px-4 py-2">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-6 h-6 bg-gray-200 rounded-full flex items-center justify-center text-gray-600 text-xs font-bold">5</div>
+                                    <span class="text-sm text-gray-600">恒信商务代理中心</span>
+                                </div>
+                                <span class="text-sm font-semibold text-gray-500">92.1分</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        // 代办机构数量柱状图
+        const agencyCtx = document.getElementById('agencyChart').getContext('2d');
+        new Chart(agencyCtx, {
+            type: 'bar',
+            data: {
+                labels: ['1月', '2月', '3月', '4月', '5月', '6月', '7月', '8月', '9月', '10月', '11月', '12月'],
+                datasets: [
+                    {
+                        label: '今年',
+                        data: [650, 720, 800, 750, 850, 900, 820, 880, 920, 850, 780, 750],
+                        backgroundColor: '#3B82F6',
+                        borderRadius: 4,
+                    },
+                    {
+                        label: '去年',
+                        data: [550, 620, 700, 650, 750, 800, 720, 780, 820, 750, 680, 650],
+                        backgroundColor: '#93C5FD',
+                        borderRadius: 4,
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'top',
+                        align: 'end',
+                        labels: {
+                            usePointStyle: true,
+                            boxWidth: 8,
+                        }
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        grid: {
+                            color: '#F1F5F9',
+                        },
+                        ticks: {
+                            color: '#94A3B8',
+                            font: { size: 11 }
+                        }
+                    },
+                    x: {
+                        grid: {
+                            display: false,
+                        },
+                        ticks: {
+                            color: '#64748B',
+                            font: { size: 11 }
+                        }
+                    }
+                }
+            }
+        });
+
+        // 业务种类占比环形图
+        const businessCtx = document.getElementById('businessChart').getContext('2d');
+        new Chart(businessCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['个体设立', '公司设立', '个体注销', '公司变更', '代理记账', '变更登记', '公司注销'],
+                datasets: [{
+                    data: [40, 21, 24, 15, 18, 12, 10],
+                    backgroundColor: [
+                        '#3B82F6',
+                        '#60A5FA',
+                        '#93C5FD',
+                        '#F59E0B',
+                        '#10B981',
+                        '#8B5CF6',
+                        '#EC4899'
+                    ],
+                    borderWidth: 0,
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                cutout: '65%',
+                plugins: {
+                    legend: {
+                        position: 'right',
+                        labels: {
+                            usePointStyle: true,
+                            boxWidth: 8,
+                            padding: 15,
+                            font: { size: 12 }
+                        }
+                    }
+                }
+            },
+            plugins: [{
+                id: 'centerText',
+                beforeDraw: function(chart) {
+                    const width = chart.width,
+                          height = chart.height,
+                          ctx = chart.ctx;
+                    
+                    ctx.restore();
+                    const fontSize = (height / 114).toFixed(2);
+                    ctx.font = `bold ${fontSize}em Inter, sans-serif`;
+                    ctx.textBaseline = 'middle';
+                    ctx.fillStyle = '#1F2937';
+                    
+                    const text = '364',
+                          textX = Math.round((width - ctx.measureText(text).width) / 2) - 40,
+                          textY = height / 2;
+                    
+                    ctx.fillText(text, textX, textY);
+
+                    ctx.font = `${(height / 200).toFixed(2)}em Inter, sans-serif`;
+                    ctx.fillStyle = '#6B7280';
+                    const subText = '总数',
+                          subTextX = Math.round((width - ctx.measureText(subText).width) / 2) - 40,
+                          subTextY = height / 2 + 20;
+                    ctx.fillText(subText, subTextX, subTextY);
+                    ctx.save();
+                }
+            }]
+        });
+
+        // 代办人员数量柱状图
+        const personnelCtx = document.getElementById('personnelChart').getContext('2d');
+        new Chart(personnelCtx, {
+            type: 'bar',
+            data: {
+                labels: ['1月', '2月', '3月', '4月', '5月', '6月', '7月', '8月', '9月', '10月', '11月', '12月'],
+                datasets: [
+                    {
+                        label: '今年',
+                        data: [85, 92, 105, 98, 112, 118, 108, 115, 122, 110, 102, 95],
+                        backgroundColor: '#F97316',
+                        borderRadius: 4,
+                    },
+                    {
+                        label: '去年',
+                        data: [72, 78, 88, 82, 95, 100, 92, 98, 105, 95, 88, 82],
+                        backgroundColor: '#FDBA74',
+                        borderRadius: 4,
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'top',
+                        align: 'end',
+                        labels: {
+                            usePointStyle: true,
+                            boxWidth: 8,
+                        }
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        grid: {
+                            color: '#F1F5F9',
+                        },
+                        ticks: {
+                            color: '#94A3B8',
+                            font: { size: 11 }
+                        }
+                    },
+                    x: {
+                        grid: {
+                            display: false,
+                        },
+                        ticks: {
+                            color: '#64748B',
+                            font: { size: 11 }
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
